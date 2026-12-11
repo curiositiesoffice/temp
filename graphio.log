@@ -1,22 +1,36 @@
-[2026-12-11 23:53:12.086] [main] [info] [saleae_log.cpp:354] Logfile path set to: C:\Users\adam\AppData\Roaming\Logic\logs\2026-12-11_23-53-08_fdadd9cb-1b4c-4f21-abd4-d00fcc69c297\graphio.log
-[2026-12-11 23:53:12.086] [main] [critical] [saleae_log.cpp:357] Global logging level is set to: info
-[2026-12-11 23:53:13.655] [main] [info] [graph_server.cpp:832] Creating session -2
-[2026-12-11 23:53:13.734] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: -2
-[2026-12-11 23:53:13.734] [main] [info] [graph_server.cpp:915] DeleteGraph( -2 )
-[2026-12-11 23:53:14.037] [main] [info] [graph_server.cpp:832] Creating session -1
-[2026-12-11 23:53:14.081] [usb] [info] [DevicesManager.cpp:198] Resetting DevicesManager
-[2026-12-11 23:53:14.294] [usb] [info] [base_usb_manager.cpp:33] SALEAE_IGNORE_DEVICE is set to NullOpt
-[2026-12-11 23:53:14.586] [main] [info] [WindowsUsbDevice.cpp:1120] Found current device path in USB list, name: saleae logic usb logic analyzer
-[2026-12-11 23:53:14.590] [usb] [info] [WindowsUsbDevice.cpp:160] Usb Host type in use: Unknown/Other. Full name: VirtualSaleae experimental USB controller
-[2026-12-11 23:53:14.591] [usb] [info] [WindowsUsbDevice.cpp:258] USB Speed: USB_HIGH_SPEED
-[2026-12-11 23:53:14.591] [usb] [info] [usb_device_utils.cpp:214] IsFirmwareDownloaded
-[2026-12-11 23:53:14.591] [usb] [info] [usb_device_utils.cpp:219] 2 endpoints
-[2026-12-11 23:53:14.608] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=826.477 MB, proc_mem_usage=303.766 MB
-[2026-12-11 23:53:15.439] [usb] [error] [DevicesManager.cpp:548] Error during device connection: Endpoint count is not 4.  The device is likely programmed with firmware from a different version and must be reconnected.:
+[2026-12-12 00:10:00.418] [main] [info] [saleae_log.cpp:354] Logfile path set to: C:\Users\adam\AppData\Roaming\Logic\logs\2026-12-12_00-09-57_f19d6bc3-9cc3-4478-98bf-99595f666129\graphio.log
+[2026-12-12 00:10:00.418] [main] [critical] [saleae_log.cpp:357] Global logging level is set to: info
+[2026-12-12 00:10:01.968] [main] [info] [graph_server.cpp:832] Creating session -2
+[2026-12-12 00:10:02.036] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: -2
+[2026-12-12 00:10:02.036] [main] [info] [graph_server.cpp:915] DeleteGraph( -2 )
+[2026-12-12 00:10:02.375] [main] [info] [graph_server.cpp:832] Creating session -1
+[2026-12-12 00:10:02.940] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=663.273 MB, proc_mem_usage=328.637 MB
+[2026-12-12 00:10:03.036] [usb] [info] [DevicesManager.cpp:198] Resetting DevicesManager
+[2026-12-12 00:10:03.098] [usb] [info] [base_usb_manager.cpp:33] SALEAE_IGNORE_DEVICE is set to NullOpt
+[2026-12-12 00:10:03.222] [main] [info] [WindowsUsbDevice.cpp:1120] Found current device path in USB list, name: saleae logic usb logic analyzer
+[2026-12-12 00:10:03.232] [usb] [info] [WindowsUsbDevice.cpp:160] Usb Host type in use: Unknown/Other. Full name: VirtualSaleae experimental USB controller
+[2026-12-12 00:10:03.234] [usb] [info] [WindowsUsbDevice.cpp:258] USB Speed: USB_HIGH_SPEED
+[2026-12-12 00:10:03.235] [usb] [info] [usb_device_utils.cpp:214] IsFirmwareDownloaded
+[2026-12-12 00:10:03.235] [usb] [info] [usb_device_utils.cpp:219] 4 endpoints
+[2026-12-12 00:10:03.664] [usb] [error] [DevicesManager.cpp:548] Error during device connection: Device is not responsive, please reconnect the device. error: WinUsb_WritePipe failed; , Error(50) :
 Stack trace (most recent call first):
 #0  0x00000001814f9ab0 in PyInit_analog_span_adc
 #1  0x00000001811ff53d in PyInit_analog_span_adc
-#2  0x00000001805fd76b in SimulationChannelDescriptorGroup::operator=
+#2  0x00000001812257a9 in PyInit_analog_span_adc
+#3  0x000000018060165e in SimulationChannelDescriptorGroup::operator=
+#4  0x00000001805fd5f5 in SimulationChannelDescriptorGroup::operator=
+#5  0x00000001812134b7 in PyInit_analog_span_adc
+#6  0x0000000180592fad in SetLogFileName
+#7  0x0000000180591494 in SetLogFileName
+#8  0x000000018059246a in SetLogFileName
+#9  0x000000018058c311 in SetLogFileName
+#10 0x00007ffb9656cd2f in wcsrchr
+#11 0x00007ffb9758cd86 in BaseThreadInitThunk
+#12 0x00007ffb993ecaeb in RtlUserThreadStart:
+Stack trace (most recent call first):
+#0  0x00000001814f9ab0 in PyInit_analog_span_adc
+#1  0x00000001811ff53d in PyInit_analog_span_adc
+#2  0x00000001805fd73c in SimulationChannelDescriptorGroup::operator=
 #3  0x00000001812134b7 in PyInit_analog_span_adc
 #4  0x0000000180592fad in SetLogFileName
 #5  0x0000000180591494 in SetLogFileName
@@ -25,198 +39,23 @@ Stack trace (most recent call first):
 #8  0x00007ffb9656cd2f in wcsrchr
 #9  0x00007ffb9758cd86 in BaseThreadInitThunk
 #10 0x00007ffb993ecaeb in RtlUserThreadStart
-[2026-12-11 23:53:15.440] [device] [error] [DevicesManager.cpp:673] device error or disconnection during device-specific construction: Endpoint count is not 4.  The device is likely programmed with firmware from a different version and must be reconnected.:
+[2026-12-12 00:10:03.664] [device] [error] [DevicesManager.cpp:673] device error or disconnection during device-specific construction: Device is not responsive, please reconnect the device. error: WinUsb_WritePipe failed; , Error(50) :
 Stack trace (most recent call first):
 #0  0x00000001814f9ab0 in PyInit_analog_span_adc
 #1  0x00000001811ff53d in PyInit_analog_span_adc
-#2  0x00000001805fd76b in SimulationChannelDescriptorGroup::operator=
-#3  0x00000001812134b7 in PyInit_analog_span_adc
-#4  0x0000000180592fad in SetLogFileName
-#5  0x0000000180591494 in SetLogFileName
-#6  0x000000018059246a in SetLogFileName
-#7  0x000000018058c311 in SetLogFileName
-#8  0x00007ffb9656cd2f in wcsrchr
-#9  0x00007ffb9758cd86 in BaseThreadInitThunk
-#10 0x00007ffb993ecaeb in RtlUserThreadStart
-[2026-12-11 23:53:15.444] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0xF4243) from DSInitializing(msg=, progress=0%) to DSReady()
-[2026-12-11 23:53:15.446] [device] [info] [GenericDevice.cpp:67] Updating device state (LogicPro8/0xF4244) from DSInitializing(msg=, progress=0%) to DSReady()
-[2026-12-11 23:53:15.447] [device] [info] [GenericDevice.cpp:67] Updating device state (LogicPro16/0xF4241) from DSInitializing(msg=, progress=0%) to DSReady()
-[2026-12-11 23:53:15.612] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=763.715 MB, proc_mem_usage=367.078 MB
-[2026-12-11 23:53:16.637] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=744.770 MB, proc_mem_usage=367.727 MB
-[2026-12-11 23:53:17.655] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=737.293 MB, proc_mem_usage=367.727 MB
-[2026-12-11 23:53:18.678] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=732.773 MB, proc_mem_usage=367.727 MB
-[2026-12-11 23:53:19.684] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=736.340 MB, proc_mem_usage=356.629 MB
-[2026-12-11 23:53:20.696] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=726.852 MB, proc_mem_usage=356.637 MB
-[2026-12-11 23:53:21.706] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=724.656 MB, proc_mem_usage=356.641 MB
-[2026-12-11 23:53:22.714] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=724.191 MB, proc_mem_usage=356.688 MB
-[2026-12-11 23:53:23.717] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=725.105 MB, proc_mem_usage=356.750 MB
-[2026-12-11 23:53:24.720] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=727.734 MB, proc_mem_usage=356.750 MB
-[2026-12-11 23:53:25.722] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=723.500 MB, proc_mem_usage=356.754 MB
-[2026-12-11 23:53:26.726] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=722.020 MB, proc_mem_usage=356.754 MB
-[2026-12-11 23:53:27.730] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=723.551 MB, proc_mem_usage=356.762 MB
-[2026-12-11 23:53:28.732] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=724.465 MB, proc_mem_usage=356.766 MB
-[2026-12-11 23:53:29.735] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=723.949 MB, proc_mem_usage=356.766 MB
-[2026-12-11 23:53:30.737] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=724.559 MB, proc_mem_usage=356.770 MB
-[2026-12-11 23:53:31.740] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=724.984 MB, proc_mem_usage=356.770 MB
-[2026-12-11 23:53:32.745] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=759.820 MB, proc_mem_usage=356.840 MB
-[2026-12-11 23:53:33.764] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=759.742 MB, proc_mem_usage=356.840 MB
-[2026-12-11 23:53:34.777] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=760.703 MB, proc_mem_usage=356.840 MB
-[2026-12-11 23:53:35.787] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=760.621 MB, proc_mem_usage=356.840 MB
-[2026-12-11 23:53:36.795] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=760.758 MB, proc_mem_usage=356.840 MB
-[2026-12-11 23:53:37.802] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=766.660 MB, proc_mem_usage=356.840 MB
-[2026-12-11 23:53:38.810] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=767.145 MB, proc_mem_usage=356.840 MB
-[2026-12-11 23:53:39.818] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=788.711 MB, proc_mem_usage=336.609 MB
-[2026-12-11 23:53:40.826] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=787.527 MB, proc_mem_usage=336.695 MB
-[2026-12-11 23:53:41.832] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=789.312 MB, proc_mem_usage=336.734 MB
-[2026-12-11 23:53:42.840] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=792.422 MB, proc_mem_usage=336.734 MB
-[2026-12-11 23:53:43.848] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=793.898 MB, proc_mem_usage=336.734 MB
-[2026-12-11 23:53:44.857] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=795.211 MB, proc_mem_usage=336.738 MB
-[2026-12-11 23:53:45.864] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=798.699 MB, proc_mem_usage=336.742 MB
-[2026-12-11 23:53:46.873] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=799.512 MB, proc_mem_usage=336.742 MB
-[2026-12-11 23:53:47.881] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=808.012 MB, proc_mem_usage=336.801 MB
-[2026-12-11 23:53:48.887] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=812.133 MB, proc_mem_usage=333.656 MB
-[2026-12-11 23:53:49.895] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=813.422 MB, proc_mem_usage=333.719 MB
-[2026-12-11 23:53:50.899] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=817.844 MB, proc_mem_usage=333.719 MB
-[2026-12-11 23:53:51.904] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=816.547 MB, proc_mem_usage=333.719 MB
-[2026-12-11 23:53:52.911] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=814.914 MB, proc_mem_usage=333.719 MB
-[2026-12-11 23:53:53.927] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=809.188 MB, proc_mem_usage=333.719 MB
-[2026-12-11 23:53:54.929] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=830.578 MB, proc_mem_usage=333.719 MB
-[2026-12-11 23:53:55.932] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=827.695 MB, proc_mem_usage=333.719 MB
-[2026-12-11 23:53:56.935] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=825.078 MB, proc_mem_usage=333.719 MB
-[2026-12-11 23:53:57.940] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=823.188 MB, proc_mem_usage=333.719 MB
-[2026-12-11 23:53:58.944] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=825.637 MB, proc_mem_usage=333.719 MB
-[2026-12-11 23:53:59.948] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=829.867 MB, proc_mem_usage=333.719 MB
-[2026-12-11 23:54:00.952] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=828.617 MB, proc_mem_usage=333.723 MB
-[2026-12-11 23:54:01.957] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=833.973 MB, proc_mem_usage=333.723 MB
-[2026-12-11 23:54:02.962] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=831.852 MB, proc_mem_usage=333.727 MB
-[2026-12-11 23:54:03.970] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=833.875 MB, proc_mem_usage=333.727 MB
-[2026-12-11 23:54:04.971] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=835.641 MB, proc_mem_usage=333.727 MB
-[2026-12-11 23:54:05.976] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=836.457 MB, proc_mem_usage=333.727 MB
-[2026-12-11 23:54:06.983] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=838.637 MB, proc_mem_usage=333.727 MB
-[2026-12-11 23:54:07.991] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=842.734 MB, proc_mem_usage=333.727 MB
-[2026-12-11 23:54:08.995] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=841.938 MB, proc_mem_usage=333.703 MB
-[2026-12-11 23:54:10.004] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=842.867 MB, proc_mem_usage=333.703 MB
-[2026-12-11 23:54:11.012] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=844.254 MB, proc_mem_usage=333.703 MB
-[2026-12-11 23:54:12.020] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=844.305 MB, proc_mem_usage=333.703 MB
-[2026-12-11 23:54:13.027] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=844.891 MB, proc_mem_usage=333.766 MB
-[2026-12-11 23:54:14.035] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=844.531 MB, proc_mem_usage=333.766 MB
-[2026-12-11 23:54:15.042] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=848.965 MB, proc_mem_usage=329.512 MB
-[2026-12-11 23:54:16.049] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=847.449 MB, proc_mem_usage=329.512 MB
-[2026-12-11 23:54:17.053] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=847.645 MB, proc_mem_usage=329.512 MB
-[2026-12-11 23:54:18.059] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=848.023 MB, proc_mem_usage=329.512 MB
-[2026-12-11 23:54:19.213] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=812.746 MB, proc_mem_usage=329.516 MB
-[2026-12-11 23:54:20.248] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=800.703 MB, proc_mem_usage=329.516 MB
-[2026-12-11 23:54:21.255] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=799.895 MB, proc_mem_usage=329.488 MB
-[2026-12-11 23:54:22.262] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=801.383 MB, proc_mem_usage=329.488 MB
-[2026-12-11 23:54:23.269] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=800.625 MB, proc_mem_usage=329.488 MB
-[2026-12-11 23:54:24.273] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=801.930 MB, proc_mem_usage=329.492 MB
-[2026-12-11 23:54:25.280] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=802.781 MB, proc_mem_usage=329.496 MB
-[2026-12-11 23:54:26.299] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=809.996 MB, proc_mem_usage=329.500 MB
-[2026-12-11 23:54:27.314] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=810.371 MB, proc_mem_usage=329.500 MB
-[2026-12-11 23:54:28.325] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=809.051 MB, proc_mem_usage=329.500 MB
-[2026-12-11 23:54:29.327] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=808.914 MB, proc_mem_usage=329.500 MB
-[2026-12-11 23:54:30.334] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=809.629 MB, proc_mem_usage=329.504 MB
-[2026-12-11 23:54:31.339] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=814.230 MB, proc_mem_usage=329.504 MB
-[2026-12-11 23:54:32.342] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=812.340 MB, proc_mem_usage=329.504 MB
-[2026-12-11 23:54:33.347] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=812.934 MB, proc_mem_usage=329.504 MB
-[2026-12-11 23:54:34.354] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=813.605 MB, proc_mem_usage=329.504 MB
-[2026-12-11 23:54:35.363] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=813.906 MB, proc_mem_usage=329.504 MB
-[2026-12-11 23:54:36.371] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=814.125 MB, proc_mem_usage=329.504 MB
-[2026-12-11 23:54:37.379] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=814.824 MB, proc_mem_usage=329.504 MB
-[2026-12-11 23:54:38.387] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=814.984 MB, proc_mem_usage=329.508 MB
-[2026-12-11 23:54:39.394] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=815.434 MB, proc_mem_usage=329.512 MB
-[2026-12-11 23:54:40.402] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=815.449 MB, proc_mem_usage=329.512 MB
-[2026-12-11 23:54:41.410] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=815.617 MB, proc_mem_usage=329.512 MB
-[2026-12-11 23:54:42.418] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=815.852 MB, proc_mem_usage=329.512 MB
-[2026-12-11 23:54:43.429] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=816.000 MB, proc_mem_usage=329.512 MB
-[2026-12-11 23:54:44.435] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=816.137 MB, proc_mem_usage=329.512 MB
-[2026-12-11 23:54:45.455] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=816.246 MB, proc_mem_usage=329.516 MB
-[2026-12-11 23:54:46.466] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=816.410 MB, proc_mem_usage=329.520 MB
-[2026-12-11 23:54:47.471] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=816.641 MB, proc_mem_usage=329.520 MB
-[2026-12-11 23:54:48.475] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=817.078 MB, proc_mem_usage=329.520 MB
-[2026-12-11 23:54:49.484] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=817.918 MB, proc_mem_usage=327.668 MB
-[2026-12-11 23:54:50.504] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=820.391 MB, proc_mem_usage=327.668 MB
-[2026-12-11 23:54:51.507] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=820.395 MB, proc_mem_usage=327.730 MB
-[2026-12-11 23:54:52.510] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=821.281 MB, proc_mem_usage=327.730 MB
-[2026-12-11 23:54:53.741] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=822.426 MB, proc_mem_usage=327.621 MB
-[2026-12-11 23:54:54.746] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=812.957 MB, proc_mem_usage=327.621 MB
-[2026-12-11 23:54:55.758] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=810.008 MB, proc_mem_usage=327.621 MB
-[2026-12-11 23:54:56.763] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=808.074 MB, proc_mem_usage=327.621 MB
-[2026-12-11 23:54:57.765] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=806.785 MB, proc_mem_usage=327.262 MB
-[2026-12-11 23:54:58.771] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=812.469 MB, proc_mem_usage=327.262 MB
-[2026-12-11 23:54:59.776] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=809.781 MB, proc_mem_usage=327.262 MB
-[2026-12-11 23:55:00.839] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=808.973 MB, proc_mem_usage=327.262 MB
-[2026-12-11 23:55:02.314] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=800.477 MB, proc_mem_usage=327.262 MB
-[2026-12-11 23:55:03.319] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=786.328 MB, proc_mem_usage=327.262 MB
-[2026-12-11 23:55:04.353] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=771.418 MB, proc_mem_usage=327.262 MB
-[2026-12-11 23:55:05.367] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=759.129 MB, proc_mem_usage=327.262 MB
-[2026-12-11 23:55:06.387] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=750.480 MB, proc_mem_usage=327.262 MB
-[2026-12-11 23:55:07.398] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=747.887 MB, proc_mem_usage=327.262 MB
-[2026-12-11 23:55:08.402] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=748.270 MB, proc_mem_usage=327.262 MB
-[2026-12-11 23:55:09.418] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=748.902 MB, proc_mem_usage=327.262 MB
-[2026-12-11 23:55:10.589] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=741.824 MB, proc_mem_usage=327.273 MB
-[2026-12-11 23:55:11.592] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=740.590 MB, proc_mem_usage=327.273 MB
-[2026-12-11 23:55:12.603] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=740.531 MB, proc_mem_usage=327.273 MB
-[2026-12-11 23:55:14.014] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=721.770 MB, proc_mem_usage=327.273 MB
-[2026-12-11 23:55:15.021] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=700.277 MB, proc_mem_usage=327.273 MB
-[2026-12-11 23:55:16.027] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=698.238 MB, proc_mem_usage=327.273 MB
-[2026-12-11 23:55:17.037] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=708.809 MB, proc_mem_usage=327.340 MB
-[2026-12-11 23:55:18.043] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=700.727 MB, proc_mem_usage=327.340 MB
-[2026-12-11 23:55:19.060] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=705.820 MB, proc_mem_usage=327.336 MB
-[2026-12-11 23:55:20.071] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=698.516 MB, proc_mem_usage=327.336 MB
-[2026-12-11 23:55:21.079] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=700.484 MB, proc_mem_usage=327.336 MB
-[2026-12-11 23:55:22.085] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=699.156 MB, proc_mem_usage=327.336 MB
-[2026-12-11 23:55:23.097] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=699.418 MB, proc_mem_usage=327.316 MB
-[2026-12-11 23:55:24.117] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=694.793 MB, proc_mem_usage=327.320 MB
-[2026-12-11 23:55:25.117] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=708.684 MB, proc_mem_usage=327.320 MB
-[2026-12-11 23:55:26.132] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=701.004 MB, proc_mem_usage=327.320 MB
-[2026-12-11 23:55:27.136] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=703.133 MB, proc_mem_usage=327.320 MB
-[2026-12-11 23:55:28.152] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=703.297 MB, proc_mem_usage=327.320 MB
-[2026-12-11 23:55:29.155] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=706.934 MB, proc_mem_usage=327.328 MB
-[2026-12-11 23:55:30.168] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=708.184 MB, proc_mem_usage=327.328 MB
-[2026-12-11 23:55:31.180] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=709.781 MB, proc_mem_usage=327.328 MB
-[2026-12-11 23:55:32.196] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=709.633 MB, proc_mem_usage=327.328 MB
-[2026-12-11 23:55:33.202] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=709.621 MB, proc_mem_usage=327.328 MB
-[2026-12-11 23:55:34.211] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=712.121 MB, proc_mem_usage=327.328 MB
-[2026-12-11 23:55:35.222] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=740.906 MB, proc_mem_usage=327.328 MB
-[2026-12-11 23:55:36.232] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=743.117 MB, proc_mem_usage=327.328 MB
-[2026-12-11 23:55:37.245] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=742.688 MB, proc_mem_usage=327.332 MB
-[2026-12-11 23:55:38.248] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=738.227 MB, proc_mem_usage=327.332 MB
-[2026-12-11 23:55:39.269] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=730.383 MB, proc_mem_usage=327.332 MB
-[2026-12-11 23:55:40.272] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=720.863 MB, proc_mem_usage=327.332 MB
-[2026-12-11 23:55:41.274] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=707.691 MB, proc_mem_usage=326.969 MB
-[2026-12-11 23:55:42.303] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=691.262 MB, proc_mem_usage=326.969 MB
-[2026-12-11 23:55:43.306] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=675.680 MB, proc_mem_usage=326.973 MB
-[2026-12-11 23:55:44.307] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=691.059 MB, proc_mem_usage=326.973 MB
-[2026-12-11 23:55:45.311] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=701.320 MB, proc_mem_usage=326.980 MB
-[2026-12-11 23:55:46.328] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=713.027 MB, proc_mem_usage=326.980 MB
-[2026-12-11 23:55:47.336] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=713.043 MB, proc_mem_usage=326.980 MB
-[2026-12-11 23:55:48.350] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=714.164 MB, proc_mem_usage=326.980 MB
-[2026-12-11 23:55:49.364] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=735.066 MB, proc_mem_usage=326.980 MB
-[2026-12-11 23:55:50.368] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=724.398 MB, proc_mem_usage=326.980 MB
-[2026-12-11 23:55:51.368] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=725.434 MB, proc_mem_usage=326.980 MB
-[2026-12-11 23:55:52.384] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=759.586 MB, proc_mem_usage=326.980 MB
-[2026-12-11 23:55:53.391] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=746.945 MB, proc_mem_usage=326.980 MB
-[2026-12-11 23:55:54.400] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=747.395 MB, proc_mem_usage=326.980 MB
-[2026-12-11 23:55:55.405] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=754.207 MB, proc_mem_usage=326.980 MB
-[2026-12-11 23:55:56.416] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=754.207 MB, proc_mem_usage=326.984 MB
-[2026-12-11 23:55:57.431] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=754.281 MB, proc_mem_usage=326.984 MB
-[2026-12-11 23:55:58.434] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=755.637 MB, proc_mem_usage=326.984 MB
-[2026-12-11 23:55:59.438] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=756.766 MB, proc_mem_usage=326.984 MB
-[2026-12-11 23:56:00.442] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=757.074 MB, proc_mem_usage=326.984 MB
-[2026-12-11 23:56:01.446] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=761.852 MB, proc_mem_usage=327.113 MB
-[2026-12-11 23:56:02.446] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=758.367 MB, proc_mem_usage=327.113 MB
-[2026-12-11 23:56:03.461] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=757.820 MB, proc_mem_usage=327.113 MB
-[2026-12-11 23:56:04.553] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=759.691 MB, proc_mem_usage=327.113 MB
-[2026-12-11 23:56:05.597] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=765.406 MB, proc_mem_usage=327.113 MB
-[2026-12-11 23:56:06.598] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=737.969 MB, proc_mem_usage=327.113 MB
-[2026-12-11 23:56:07.601] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=740.453 MB, proc_mem_usage=327.113 MB
-[2026-12-11 23:56:08.602] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=741.289 MB, proc_mem_usage=327.121 MB
-[2026-12-11 23:56:09.604] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=739.449 MB, proc_mem_usage=327.125 MB
-[2026-12-11 23:56:10.616] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=743.680 MB, proc_mem_usage=327.125 MB
-[2026-12-11 23:56:11.619] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=744.945 MB, proc_mem_usage=327.125 MB
-[2026-12-11 23:56:12.623] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=747.891 MB, proc_mem_usage=327.125 MB
-[2026-12-11 23:56:13.629] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=748.320 MB, proc_mem_usage=327.125 MB
-[2026-12-11 23:56:14.629] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=750.848 MB, proc_mem_usage=327.125 MB
-[2026-12-11 23:56:15.639] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=752.375 MB, proc_mem_usage=327.129 MB
-[2026-12-11 23:56:16.649] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=753.172 MB, proc_mem_us
+#2  0x00000001812257a9 in PyInit_analog_span_adc
+#3  0x000000018060165e in SimulationChannelDescriptorGroup::operator=
+#4  0x00000001805fd5f5 in SimulationChannelDescriptorGroup::operator=
+#5  0x00000001812134b7 in PyInit_analog_span_adc
+#6  0x0000000180592fad in SetLogFileName
+#7  0x0000000180591494 in SetLogFileName
+#8  0x000000018059246a in SetLogFileName
+#9  0x000000018058c311 in SetLogFileName
+#10 0x00007ffb9656cd2f in wcsrchr
+#11 0x00007ffb9758cd86 in BaseThreadInitThunk
+#12 0x00007ffb993ecaeb in RtlUserThreadStart:
+Stack trace (most recent call first):
+#0  0x00000001814f9ab0 in PyInit_analog_span_adc
+#1  0x00000001811ff53d in PyInit_analog_span_adc
+#2  0x00000001805fd73c in SimulationChannelDescriptorGroup::operator=
+#3  0x00000001812134b7
