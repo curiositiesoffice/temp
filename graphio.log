@@ -1,574 +1,239 @@
-[2026-12-12 07:19:57.518] [main] [info] [saleae_log.cpp:354] Logfile path set to: C:\Users\adam\AppData\Roaming\Logic\logs\2026-12-12_07-19-52_0e6295c9-e2be-4407-98b2-001ac1f18875\graphio.log
-[2026-12-12 07:19:57.518] [main] [critical] [saleae_log.cpp:357] Global logging level is set to: info
-[2026-12-12 07:19:59.431] [main] [info] [graph_server.cpp:832] Creating session -2
-[2026-12-12 07:19:59.525] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: -2
-[2026-12-12 07:19:59.525] [main] [info] [graph_server.cpp:915] DeleteGraph( -2 )
-[2026-12-12 07:19:59.875] [main] [info] [graph_server.cpp:832] Creating session -1
-[2026-12-12 07:20:00.468] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=584.277 MB, proc_mem_usage=326.828 MB
-[2026-12-12 07:20:00.616] [usb] [info] [DevicesManager.cpp:198] Resetting DevicesManager
-[2026-12-12 07:20:00.628] [usb] [info] [base_usb_manager.cpp:33] SALEAE_IGNORE_DEVICE is set to NullOpt
-[2026-12-12 07:20:00.789] [main] [info] [WindowsUsbDevice.cpp:1120] Found current device path in USB list, name: saleae logic usb logic analyzer
-[2026-12-12 07:20:00.813] [usb] [info] [WindowsUsbDevice.cpp:160] Usb Host type in use: Unknown/Other. Full name: VirtualSaleae experimental USB controller
-[2026-12-12 07:20:00.816] [usb] [info] [WindowsUsbDevice.cpp:258] USB Speed: USB_HIGH_SPEED
-[2026-12-12 07:20:00.816] [usb] [info] [usb_device_utils.cpp:214] IsFirmwareDownloaded
-[2026-12-12 07:20:00.817] [usb] [info] [usb_device_utils.cpp:219] 4 endpoints
-[2026-12-12 07:20:00.872] [device] [info] [LogicDevice.cpp:58] Logic Device ID: 0xffffffffffffffff
-[2026-12-12 07:20:00.884] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic/0xFFFFFFFFFFFFFFFF) from DSInitializing(msg=, progress=0%) to DSReady()
-[2026-12-12 07:20:00.887] [usb] [info] [DevicesManager.cpp:611] Total AddNewDevice took 0.2570955s
-[2026-12-12 07:20:00.902] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0xF4243) from DSInitializing(msg=, progress=0%) to DSReady()
-[2026-12-12 07:20:00.904] [device] [info] [GenericDevice.cpp:67] Updating device state (LogicPro8/0xF4244) from DSInitializing(msg=, progress=0%) to DSReady()
-[2026-12-12 07:20:00.906] [device] [info] [GenericDevice.cpp:67] Updating device state (LogicPro16/0xF4241) from DSInitializing(msg=, progress=0%) to DSReady()
-[2026-12-12 07:20:00.926] [main] [info] [graph_server.cpp:832] Creating session 0
-[2026-12-12 07:20:01.010] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
-[2026-12-12 07:20:01.035] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
-[2026-12-12 07:20:01.035] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
-[2026-12-12 07:20:01.232] [main] [info] [logic_device_node.cpp:299] enable channels
-[2026-12-12 07:20:01.266] [main] [info] [logic_device_node.cpp:270] set sample rate: 4000000, 0
-[2026-12-12 07:20:01.535] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=576.242 MB, proc_mem_usage=333.031 MB
-[2026-12-12 07:20:02.542] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=496.801 MB, proc_mem_usage=368.180 MB
-[2026-12-12 07:20:03.575] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=466.641 MB, proc_mem_usage=376.164 MB
-[2026-12-12 07:20:04.578] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=533.488 MB, proc_mem_usage=379.332 MB
-[2026-12-12 07:20:05.631] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=525.746 MB, proc_mem_usage=383.918 MB
-[2026-12-12 07:20:06.644] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=524.285 MB, proc_mem_usage=385.133 MB
-[2026-12-12 07:20:06.838] [main] [info] [logic_device_node.cpp:454] Start Capture
-[2026-12-12 07:20:06.840] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
-[2026-12-12 07:20:06.840] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
-[2026-12-12 07:20:06.882] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=81920, timeout=1000
-[2026-12-12 07:20:06.882] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5859, chunk_size_bytes=81920
-[2026-12-12 07:20:07.692] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=509.688 MB, proc_mem_usage=405.074 MB
-[2026-12-12 07:20:08.777] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=509.738 MB, proc_mem_usage=409.344 MB
-[2026-12-12 07:20:09.649] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
-[2026-12-12 07:20:09.650] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1001, block_until_stopped=true
-[2026-12-12 07:20:09.686] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
-[2026-12-12 07:20:09.690] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:09.690] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:09.690] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:09.690] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:09.690] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:09.690] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:09.690] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:09.690] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:09.690] [main] [info] [logic_device_node.cpp:641] Done processing tasks
-[2026-12-12 07:20:09.690] [main] [info] [logic_device_node.cpp:590] Received data, but not capturing
-[2026-12-12 07:20:09.827] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=512.492 MB, proc_mem_usage=395.434 MB
-[2026-12-12 07:20:10.832] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=515.281 MB, proc_mem_usage=396.184 MB
-[2026-12-12 07:20:11.840] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=521.949 MB, proc_mem_usage=397.207 MB
-[2026-12-12 07:20:12.441] [main] [info] [logic_device_node.cpp:270] set sample rate: 8000000, 0
-[2026-12-12 07:20:12.840] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=572.910 MB, proc_mem_usage=397.391 MB
-[2026-12-12 07:20:13.840] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=600.621 MB, proc_mem_usage=397.863 MB
-[2026-12-12 07:20:14.585] [main] [info] [graph_server.cpp:832] Creating session 1
-[2026-12-12 07:20:14.658] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
-[2026-12-12 07:20:14.660] [main] [info] [logic_device_node.cpp:251] device release request
-[2026-12-12 07:20:14.660] [usb] [info] [DevicesManager.cpp:476] Releasing device handle 1000
-[2026-12-12 07:20:14.728] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
-[2026-12-12 07:20:14.728] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
-[2026-12-12 07:20:14.769] [main] [info] [logic_device_node.cpp:299] enable channels
-[2026-12-12 07:20:14.775] [main] [info] [logic_device_node.cpp:270] set sample rate: 8000000, 0
-[2026-12-12 07:20:14.896] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=624.035 MB, proc_mem_usage=401.418 MB
-[2026-12-12 07:20:14.951] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: 0
-[2026-12-12 07:20:14.951] [main] [info] [graph_server.cpp:915] DeleteGraph( 0 )
-[2026-12-12 07:20:15.138] [main] [info] [logic_device_node.cpp:454] Start Capture
-[2026-12-12 07:20:15.139] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
-[2026-12-12 07:20:15.139] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
-[2026-12-12 07:20:15.145] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=167936, timeout=1000
-[2026-12-12 07:20:15.145] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5716, chunk_size_bytes=167936
-[2026-12-12 07:20:15.912] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=611.035 MB, proc_mem_usage=427.113 MB
-[2026-12-12 07:20:16.916] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=605.176 MB, proc_mem_usage=431.828 MB
-[2026-12-12 07:20:17.191] [usb] [error] [WindowsUsbDevice.cpp:654] Got error while waiting for overlapped event: ep=0x82, result=0, last_error=Error(87) 
-[2026-12-12 07:20:17.191] [usb] [error] [UsbDevice.cpp:81] ReadStream Error: Unknown
-[2026-12-12 07:20:17.198] [usb] [error] [WindowsUsbDevice.cpp:708] Capture failure:  Transfers(69) TransferSize(167936) HostVendor(Unknown/Other) HostName(VirtualSaleae experimental USB controller) Load(85) PhysAvail(605 MB) PhysTotal(4074 MB) PageAvail(1130 MB) PageTotal(5482 MB) VirtAvail(130022574 MB) VirtTotal(134217727 MB) 
-[2026-12-12 07:20:17.198] [usb] [info] [WindowsUsbDevice.cpp:713] Neither ETRON or VIA in use, resetting pipe.
-[2026-12-12 07:20:17.198] [usb] [info] [WindowsUsbDevice.cpp:717] WinUsb_ResetPipe worked.
-[2026-12-12 07:20:17.447] [device] [error] [LogicDevice.cpp:310] Streaming error: Unknown OtherUsbException
-[2026-12-12 07:20:17.447] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
-[2026-12-12 07:20:17.453] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1002, block_until_stopped=true
-[2026-12-12 07:20:17.454] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:17.454] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:17.454] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:17.454] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:17.454] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:17.454] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:17.454] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:17.454] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:17.454] [main] [info] [logic_device_node.cpp:641] Done processing tasks
-[2026-12-12 07:20:17.966] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=626.453 MB, proc_mem_usage=411.621 MB
-[2026-12-12 07:20:18.404] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
-[2026-12-12 07:20:18.972] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=610.781 MB, proc_mem_usage=413.078 MB
-[2026-12-12 07:20:20.063] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=614.094 MB, proc_mem_usage=413.762 MB
-[2026-12-12 07:20:21.064] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=610.996 MB, proc_mem_usage=413.672 MB
-[2026-12-12 07:20:22.065] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=613.176 MB, proc_mem_usage=413.676 MB
-[2026-12-12 07:20:23.191] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=617.969 MB, proc_mem_usage=414.391 MB
-[2026-12-12 07:20:24.201] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=620.016 MB, proc_mem_usage=411.770 MB
-[2026-12-12 07:20:25.255] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=619.895 MB, proc_mem_usage=412.477 MB
-[2026-12-12 07:20:26.257] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=617.402 MB, proc_mem_usage=413.184 MB
-[2026-12-12 07:20:27.259] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=621.488 MB, proc_mem_usage=413.258 MB
-[2026-12-12 07:20:27.403] [main] [info] [logic_device_node.cpp:270] set sample rate: 24000000, 0
-[2026-12-12 07:20:28.262] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=661.125 MB, proc_mem_usage=374.914 MB
-[2026-12-12 07:20:29.299] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=651.562 MB, proc_mem_usage=376.578 MB
-[2026-12-12 07:20:29.920] [main] [info] [graph_server.cpp:832] Creating session 2
-[2026-12-12 07:20:29.969] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
-[2026-12-12 07:20:29.970] [main] [info] [logic_device_node.cpp:251] device release request
-[2026-12-12 07:20:29.970] [usb] [info] [DevicesManager.cpp:476] Releasing device handle 1000
-[2026-12-12 07:20:29.980] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
-[2026-12-12 07:20:29.980] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
-[2026-12-12 07:20:30.000] [main] [info] [logic_device_node.cpp:299] enable channels
-[2026-12-12 07:20:30.002] [main] [info] [logic_device_node.cpp:270] set sample rate: 24000000, 0
-[2026-12-12 07:20:30.154] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: 1
-[2026-12-12 07:20:30.155] [main] [info] [graph_server.cpp:915] DeleteGraph( 1 )
-[2026-12-12 07:20:30.332] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=643.078 MB, proc_mem_usage=378.789 MB
-[2026-12-12 07:20:30.410] [main] [info] [logic_device_node.cpp:454] Start Capture
-[2026-12-12 07:20:30.411] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
-[2026-12-12 07:20:30.411] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
-[2026-12-12 07:20:30.426] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=512000, timeout=1000
-[2026-12-12 07:20:30.426] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5625, chunk_size_bytes=512000
-[2026-12-12 07:20:30.546] [usb] [error] [WindowsUsbDevice.cpp:654] Got error while waiting for overlapped event: ep=0x82, result=0, last_error=Error(50) 
-[2026-12-12 07:20:30.546] [usb] [error] [UsbDevice.cpp:81] ReadStream Error: Unknown
-[2026-12-12 07:20:30.826] [device] [error] [LogicDevice.cpp:257] Failed to send start command to device.
-[2026-12-12 07:20:30.834] [usb] [error] [WindowsUsbDevice.cpp:708] Capture failure:  Transfers(0) TransferSize(512000) HostVendor(Unknown/Other) HostName(VirtualSaleae experimental USB controller) Load(84) PhysAvail(622 MB) PhysTotal(4074 MB) PageAvail(1222 MB) PageTotal(5482 MB) VirtAvail(130022558 MB) VirtTotal(134217727 MB) 
-[2026-12-12 07:20:30.834] [usb] [info] [WindowsUsbDevice.cpp:713] Neither ETRON or VIA in use, resetting pipe.
-[2026-12-12 07:20:30.834] [usb] [info] [WindowsUsbDevice.cpp:717] WinUsb_ResetPipe worked.
-[2026-12-12 07:20:30.842] [device] [error] [LogicDevice.cpp:310] Streaming error: Unknown OtherUsbException
-[2026-12-12 07:20:30.842] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
-[2026-12-12 07:20:30.851] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1003, block_until_stopped=true
-[2026-12-12 07:20:30.854] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:30.854] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:30.854] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:30.854] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:30.854] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:30.854] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:30.854] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:30.854] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:30.854] [main] [info] [logic_device_node.cpp:641] Done processing tasks
-[2026-12-12 07:20:30.957] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
-[2026-12-12 07:20:31.332] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=658.961 MB, proc_mem_usage=417.980 MB
-[2026-12-12 07:20:32.333] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=659.586 MB, proc_mem_usage=417.910 MB
-[2026-12-12 07:20:33.333] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=661.285 MB, proc_mem_usage=418.352 MB
-[2026-12-12 07:20:34.342] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=662.578 MB, proc_mem_usage=418.762 MB
-[2026-12-12 07:20:34.529] [main] [info] [graph_server.cpp:832] Creating session 3
-[2026-12-12 07:20:34.568] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
-[2026-12-12 07:20:34.568] [main] [info] [logic_device_node.cpp:251] device release request
-[2026-12-12 07:20:34.568] [usb] [info] [DevicesManager.cpp:476] Releasing device handle 1000
-[2026-12-12 07:20:34.576] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
-[2026-12-12 07:20:34.576] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
-[2026-12-12 07:20:34.589] [main] [info] [logic_device_node.cpp:299] enable channels
-[2026-12-12 07:20:34.592] [main] [info] [logic_device_node.cpp:270] set sample rate: 24000000, 0
-[2026-12-12 07:20:34.716] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: 2
-[2026-12-12 07:20:34.716] [main] [info] [graph_server.cpp:915] DeleteGraph( 2 )
-[2026-12-12 07:20:34.836] [main] [info] [logic_device_node.cpp:454] Start Capture
-[2026-12-12 07:20:34.837] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
-[2026-12-12 07:20:34.837] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
-[2026-12-12 07:20:34.838] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=512000, timeout=1000
-[2026-12-12 07:20:34.838] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5625, chunk_size_bytes=512000
-[2026-12-12 07:20:34.862] [usb] [error] [WindowsUsbDevice.cpp:654] Got error while waiting for overlapped event: ep=0x82, result=0, last_error=Error(50) 
-[2026-12-12 07:20:34.862] [usb] [error] [UsbDevice.cpp:81] ReadStream Error: Unknown
-[2026-12-12 07:20:34.878] [device] [error] [LogicDevice.cpp:257] Failed to send start command to device.
-[2026-12-12 07:20:34.886] [usb] [error] [WindowsUsbDevice.cpp:708] Capture failure:  Transfers(0) TransferSize(512000) HostVendor(Unknown/Other) HostName(VirtualSaleae experimental USB controller) Load(84) PhysAvail(616 MB) PhysTotal(4074 MB) PageAvail(1217 MB) PageTotal(5482 MB) VirtAvail(130022557 MB) VirtTotal(134217727 MB) 
-[2026-12-12 07:20:34.886] [usb] [info] [WindowsUsbDevice.cpp:713] Neither ETRON or VIA in use, resetting pipe.
-[2026-12-12 07:20:34.886] [usb] [info] [WindowsUsbDevice.cpp:717] WinUsb_ResetPipe worked.
-[2026-12-12 07:20:34.890] [device] [error] [LogicDevice.cpp:310] Streaming error: Unknown OtherUsbException
-[2026-12-12 07:20:34.890] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
-[2026-12-12 07:20:34.902] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1004, block_until_stopped=true
-[2026-12-12 07:20:34.902] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:34.902] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:34.902] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:34.902] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:34.902] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:34.902] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:34.902] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:34.902] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:34.902] [main] [info] [logic_device_node.cpp:641] Done processing tasks
-[2026-12-12 07:20:34.983] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
-[2026-12-12 07:20:35.355] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=674.004 MB, proc_mem_usage=419.867 MB
-[2026-12-12 07:20:36.356] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=659.523 MB, proc_mem_usage=422.195 MB
-[2026-12-12 07:20:37.357] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=661.156 MB, proc_mem_usage=421.293 MB
-[2026-12-12 07:20:37.503] [main] [info] [logic_device_node.cpp:270] set sample rate: 16000000, 0
-[2026-12-12 07:20:38.362] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=661.199 MB, proc_mem_usage=421.609 MB
-[2026-12-12 07:20:39.001] [main] [info] [graph_server.cpp:832] Creating session 4
-[2026-12-12 07:20:39.051] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
-[2026-12-12 07:20:39.051] [main] [info] [logic_device_node.cpp:251] device release request
-[2026-12-12 07:20:39.051] [usb] [info] [DevicesManager.cpp:476] Releasing device handle 1000
-[2026-12-12 07:20:39.060] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
-[2026-12-12 07:20:39.060] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
-[2026-12-12 07:20:39.073] [main] [info] [logic_device_node.cpp:299] enable channels
-[2026-12-12 07:20:39.084] [main] [info] [logic_device_node.cpp:270] set sample rate: 16000000, 0
-[2026-12-12 07:20:39.200] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: 3
-[2026-12-12 07:20:39.200] [main] [info] [graph_server.cpp:915] DeleteGraph( 3 )
-[2026-12-12 07:20:39.316] [main] [info] [logic_device_node.cpp:454] Start Capture
-[2026-12-12 07:20:39.316] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
-[2026-12-12 07:20:39.316] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
-[2026-12-12 07:20:39.318] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=339968, timeout=1000
-[2026-12-12 07:20:39.318] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5647, chunk_size_bytes=339968
-[2026-12-12 07:20:39.363] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=628.180 MB, proc_mem_usage=462.809 MB
-[2026-12-12 07:20:39.855] [usb] [error] [WindowsUsbDevice.cpp:654] Got error while waiting for overlapped event: ep=0x82, result=0, last_error=Error(87) 
-[2026-12-12 07:20:39.855] [usb] [error] [UsbDevice.cpp:81] ReadStream Error: Unknown
-[2026-12-12 07:20:39.862] [usb] [error] [WindowsUsbDevice.cpp:708] Capture failure:  Transfers(2) TransferSize(339968) HostVendor(Unknown/Other) HostName(VirtualSaleae experimental USB controller) Load(84) PhysAvail(625 MB) PhysTotal(4074 MB) PageAvail(1169 MB) PageTotal(5482 MB) VirtAvail(130022494 MB) VirtTotal(134217727 MB) 
-[2026-12-12 07:20:39.862] [usb] [info] [WindowsUsbDevice.cpp:713] Neither ETRON or VIA in use, resetting pipe.
-[2026-12-12 07:20:39.862] [usb] [info] [WindowsUsbDevice.cpp:717] WinUsb_ResetPipe worked.
-[2026-12-12 07:20:40.095] [device] [error] [LogicDevice.cpp:310] Streaming error: Unknown OtherUsbException
-[2026-12-12 07:20:40.095] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
-[2026-12-12 07:20:40.106] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1005, block_until_stopped=true
-[2026-12-12 07:20:40.106] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:40.106] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:40.106] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:40.106] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:40.106] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:40.106] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:40.106] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:40.106] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:40.106] [main] [info] [logic_device_node.cpp:641] Done processing tasks
-[2026-12-12 07:20:40.173] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
-[2026-12-12 07:20:40.368] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=661.684 MB, proc_mem_usage=427.562 MB
-[2026-12-12 07:20:41.370] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=650.676 MB, proc_mem_usage=427.953 MB
-[2026-12-12 07:20:42.370] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=650.895 MB, proc_mem_usage=428.016 MB
-[2026-12-12 07:20:42.784] [main] [info] [graph_server.cpp:832] Creating session 5
-[2026-12-12 07:20:42.841] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
-[2026-12-12 07:20:42.841] [main] [info] [logic_device_node.cpp:251] device release request
-[2026-12-12 07:20:42.841] [usb] [info] [DevicesManager.cpp:476] Releasing device handle 1000
-[2026-12-12 07:20:42.848] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
-[2026-12-12 07:20:42.848] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
-[2026-12-12 07:20:42.864] [main] [info] [logic_device_node.cpp:299] enable channels
-[2026-12-12 07:20:42.866] [main] [info] [logic_device_node.cpp:270] set sample rate: 16000000, 0
-[2026-12-12 07:20:42.997] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: 4
-[2026-12-12 07:20:42.997] [main] [info] [graph_server.cpp:915] DeleteGraph( 4 )
-[2026-12-12 07:20:43.102] [main] [info] [logic_device_node.cpp:454] Start Capture
-[2026-12-12 07:20:43.103] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
-[2026-12-12 07:20:43.103] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
-[2026-12-12 07:20:43.111] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=339968, timeout=1000
-[2026-12-12 07:20:43.111] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5647, chunk_size_bytes=339968
-[2026-12-12 07:20:43.388] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=619.230 MB, proc_mem_usage=472.562 MB
-[2026-12-12 07:20:43.596] [usb] [error] [WindowsUsbDevice.cpp:654] Got error while waiting for overlapped event: ep=0x82, result=0, last_error=Error(87) 
-[2026-12-12 07:20:43.596] [usb] [error] [UsbDevice.cpp:81] ReadStream Error: Unknown
-[2026-12-12 07:20:43.600] [usb] [error] [WindowsUsbDevice.cpp:708] Capture failure:  Transfers(6) TransferSize(339968) HostVendor(Unknown/Other) HostName(VirtualSaleae experimental USB controller) Load(84) PhysAvail(615 MB) PhysTotal(4074 MB) PageAvail(1161 MB) PageTotal(5482 MB) VirtAvail(130022491 MB) VirtTotal(134217727 MB) 
-[2026-12-12 07:20:43.600] [usb] [info] [WindowsUsbDevice.cpp:713] Neither ETRON or VIA in use, resetting pipe.
-[2026-12-12 07:20:43.601] [usb] [info] [WindowsUsbDevice.cpp:717] WinUsb_ResetPipe worked.
-[2026-12-12 07:20:43.865] [device] [error] [LogicDevice.cpp:310] Streaming error: Unknown OtherUsbException
-[2026-12-12 07:20:43.865] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
-[2026-12-12 07:20:43.913] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1006, block_until_stopped=true
-[2026-12-12 07:20:43.913] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:43.913] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:43.913] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:43.913] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:43.913] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:43.913] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:43.913] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:43.913] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:43.913] [main] [info] [logic_device_node.cpp:641] Done processing tasks
-[2026-12-12 07:20:43.960] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
-[2026-12-12 07:20:44.379] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=656.949 MB, proc_mem_usage=435.871 MB
-[2026-12-12 07:20:45.380] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=642.699 MB, proc_mem_usage=437.062 MB
-[2026-12-12 07:20:46.381] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=644.211 MB, proc_mem_usage=437.602 MB
-[2026-12-12 07:20:47.159] [main] [info] [logic_device_node.cpp:270] set sample rate: 8000000, 0
-[2026-12-12 07:20:47.382] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=642.887 MB, proc_mem_usage=439.766 MB
-[2026-12-12 07:20:48.388] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=644.148 MB, proc_mem_usage=439.840 MB
-[2026-12-12 07:20:48.434] [main] [info] [graph_server.cpp:832] Creating session 6
-[2026-12-12 07:20:48.472] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
-[2026-12-12 07:20:48.473] [main] [info] [logic_device_node.cpp:251] device release request
-[2026-12-12 07:20:48.473] [usb] [info] [DevicesManager.cpp:476] Releasing device handle 1000
-[2026-12-12 07:20:48.479] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
-[2026-12-12 07:20:48.479] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
-[2026-12-12 07:20:48.497] [main] [info] [logic_device_node.cpp:299] enable channels
-[2026-12-12 07:20:48.499] [main] [info] [logic_device_node.cpp:270] set sample rate: 8000000, 0
-[2026-12-12 07:20:48.630] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: 5
-[2026-12-12 07:20:48.630] [main] [info] [graph_server.cpp:915] DeleteGraph( 5 )
-[2026-12-12 07:20:48.799] [main] [info] [logic_device_node.cpp:454] Start Capture
-[2026-12-12 07:20:48.800] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
-[2026-12-12 07:20:48.800] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
-[2026-12-12 07:20:48.801] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=167936, timeout=1000
-[2026-12-12 07:20:48.801] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5716, chunk_size_bytes=167936
-[2026-12-12 07:20:49.390] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=632.160 MB, proc_mem_usage=458.543 MB
-[2026-12-12 07:20:50.404] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=627.586 MB, proc_mem_usage=459.875 MB
-[2026-12-12 07:20:51.426] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=628.852 MB, proc_mem_usage=459.965 MB
-[2026-12-12 07:20:52.427] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=631.824 MB, proc_mem_usage=459.348 MB
-[2026-12-12 07:20:52.578] [usb] [error] [WindowsUsbDevice.cpp:654] Got error while waiting for overlapped event: ep=0x82, result=0, last_error=Error(87) 
-[2026-12-12 07:20:52.578] [usb] [error] [UsbDevice.cpp:81] ReadStream Error: Unknown
-[2026-12-12 07:20:52.582] [usb] [error] [WindowsUsbDevice.cpp:708] Capture failure:  Transfers(154) TransferSize(167936) HostVendor(Unknown/Other) HostName(VirtualSaleae experimental USB controller) Load(84) PhysAvail(628 MB) PhysTotal(4074 MB) PageAvail(1185 MB) PageTotal(5482 MB) VirtAvail(130022492 MB) VirtTotal(134217727 MB) 
-[2026-12-12 07:20:52.582] [usb] [info] [WindowsUsbDevice.cpp:713] Neither ETRON or VIA in use, resetting pipe.
-[2026-12-12 07:20:52.582] [usb] [info] [WindowsUsbDevice.cpp:717] WinUsb_ResetPipe worked.
-[2026-12-12 07:20:52.794] [device] [error] [LogicDevice.cpp:310] Streaming error: Unknown OtherUsbException
-[2026-12-12 07:20:52.794] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
-[2026-12-12 07:20:52.801] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1007, block_until_stopped=true
-[2026-12-12 07:20:52.801] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:52.801] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:52.801] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:52.801] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:52.801] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:52.801] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:52.801] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:52.801] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:20:52.801] [main] [info] [logic_device_node.cpp:641] Done processing tasks
-[2026-12-12 07:20:52.871] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
-[2026-12-12 07:20:53.427] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=655.102 MB, proc_mem_usage=432.605 MB
-[2026-12-12 07:20:54.430] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=651.297 MB, proc_mem_usage=434.848 MB
-[2026-12-12 07:20:55.434] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=651.461 MB, proc_mem_usage=433.855 MB
-[2026-12-12 07:20:56.434] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=651.527 MB, proc_mem_usage=434.535 MB
-[2026-12-12 07:20:57.452] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=653.848 MB, proc_mem_usage=429.891 MB
-[2026-12-12 07:20:58.454] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=655.242 MB, proc_mem_usage=428.391 MB
-[2026-12-12 07:20:59.456] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=661.457 MB, proc_mem_usage=426.074 MB
-[2026-12-12 07:20:59.606] [main] [info] [graph_server.cpp:832] Creating session 7
-[2026-12-12 07:20:59.639] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
-[2026-12-12 07:20:59.639] [main] [info] [logic_device_node.cpp:251] device release request
-[2026-12-12 07:20:59.639] [usb] [info] [DevicesManager.cpp:476] Releasing device handle 1000
-[2026-12-12 07:20:59.646] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
-[2026-12-12 07:20:59.646] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
-[2026-12-12 07:20:59.660] [main] [info] [logic_device_node.cpp:299] enable channels
-[2026-12-12 07:20:59.662] [main] [info] [logic_device_node.cpp:270] set sample rate: 8000000, 0
-[2026-12-12 07:20:59.796] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: 6
-[2026-12-12 07:20:59.796] [main] [info] [graph_server.cpp:915] DeleteGraph( 6 )
-[2026-12-12 07:21:00.058] [main] [info] [logic_device_node.cpp:454] Start Capture
-[2026-12-12 07:21:00.059] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
-[2026-12-12 07:21:00.059] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
-[2026-12-12 07:21:00.062] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=167936, timeout=1000
-[2026-12-12 07:21:00.062] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5716, chunk_size_bytes=167936
-[2026-12-12 07:21:00.499] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=647.324 MB, proc_mem_usage=437.953 MB
-[2026-12-12 07:21:01.512] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=650.496 MB, proc_mem_usage=436.191 MB
-[2026-12-12 07:21:02.515] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=650.703 MB, proc_mem_usage=436.262 MB
-[2026-12-12 07:21:03.523] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=650.996 MB, proc_mem_usage=436.598 MB
-[2026-12-12 07:21:04.539] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=652.254 MB, proc_mem_usage=435.207 MB
-[2026-12-12 07:21:05.555] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=656.742 MB, proc_mem_usage=431.625 MB
-[2026-12-12 07:21:05.790] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
-[2026-12-12 07:21:05.790] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1008, block_until_stopped=true
-[2026-12-12 07:21:05.804] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
-[2026-12-12 07:21:05.809] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:05.809] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:05.809] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:05.809] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:05.809] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:05.809] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:05.809] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:05.809] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:05.809] [main] [info] [logic_device_node.cpp:641] Done processing tasks
-[2026-12-12 07:21:05.809] [main] [info] [logic_device_node.cpp:590] Received data, but not capturing
-[2026-12-12 07:21:06.556] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=672.723 MB, proc_mem_usage=414.270 MB
-[2026-12-12 07:21:07.556] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=672.801 MB, proc_mem_usage=415.582 MB
-[2026-12-12 07:21:08.557] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=672.871 MB, proc_mem_usage=415.594 MB
-[2026-12-12 07:21:08.680] [main] [info] [logic_device_node.cpp:270] set sample rate: 12000000, 0
-[2026-12-12 07:21:09.558] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=673.508 MB, proc_mem_usage=413.680 MB
-[2026-12-12 07:21:10.559] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=673.660 MB, proc_mem_usage=413.762 MB
-[2026-12-12 07:21:10.910] [main] [info] [graph_server.cpp:832] Creating session 8
-[2026-12-12 07:21:10.954] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
-[2026-12-12 07:21:10.955] [main] [info] [logic_device_node.cpp:251] device release request
-[2026-12-12 07:21:10.955] [usb] [info] [DevicesManager.cpp:476] Releasing device handle 1000
-[2026-12-12 07:21:10.968] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
-[2026-12-12 07:21:10.968] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
-[2026-12-12 07:21:10.987] [main] [info] [logic_device_node.cpp:299] enable channels
-[2026-12-12 07:21:10.989] [main] [info] [logic_device_node.cpp:270] set sample rate: 12000000, 0
-[2026-12-12 07:21:11.149] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: 7
-[2026-12-12 07:21:11.149] [main] [info] [graph_server.cpp:915] DeleteGraph( 7 )
-[2026-12-12 07:21:11.301] [main] [info] [logic_device_node.cpp:454] Start Capture
-[2026-12-12 07:21:11.301] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
-[2026-12-12 07:21:11.301] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
-[2026-12-12 07:21:11.309] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=253952, timeout=1000
-[2026-12-12 07:21:11.309] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5670, chunk_size_bytes=253952
-[2026-12-12 07:21:11.355] [usb] [error] [WindowsUsbDevice.cpp:654] Got error while waiting for overlapped event: ep=0x82, result=0, last_error=Error(50) 
-[2026-12-12 07:21:11.355] [usb] [error] [UsbDevice.cpp:81] ReadStream Error: Unknown
-[2026-12-12 07:21:11.358] [device] [error] [LogicDevice.cpp:257] Failed to send start command to device.
-[2026-12-12 07:21:11.365] [usb] [error] [WindowsUsbDevice.cpp:708] Capture failure:  Transfers(0) TransferSize(253952) HostVendor(Unknown/Other) HostName(VirtualSaleae experimental USB controller) Load(84) PhysAvail(644 MB) PhysTotal(4074 MB) PageAvail(1263 MB) PageTotal(5482 MB) VirtAvail(130022578 MB) VirtTotal(134217727 MB) 
-[2026-12-12 07:21:11.365] [usb] [info] [WindowsUsbDevice.cpp:713] Neither ETRON or VIA in use, resetting pipe.
-[2026-12-12 07:21:11.365] [usb] [info] [WindowsUsbDevice.cpp:717] WinUsb_ResetPipe worked.
-[2026-12-12 07:21:11.370] [device] [error] [LogicDevice.cpp:310] Streaming error: Unknown OtherUsbException
-[2026-12-12 07:21:11.370] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
-[2026-12-12 07:21:11.373] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1009, block_until_stopped=true
-[2026-12-12 07:21:11.376] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:11.376] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:11.376] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:11.376] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:11.376] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:11.376] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:11.376] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:11.376] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:11.376] [main] [info] [logic_device_node.cpp:641] Done processing tasks
-[2026-12-12 07:21:11.428] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
-[2026-12-12 07:21:11.560] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=667.355 MB, proc_mem_usage=416.941 MB
-[2026-12-12 07:21:12.572] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=669.594 MB, proc_mem_usage=417.445 MB
-[2026-12-12 07:21:13.572] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=671.824 MB, proc_mem_usage=415.184 MB
-[2026-12-12 07:21:14.031] [main] [info] [graph_server.cpp:832] Creating session 9
-[2026-12-12 07:21:14.067] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
-[2026-12-12 07:21:14.067] [main] [info] [logic_device_node.cpp:251] device release request
-[2026-12-12 07:21:14.067] [usb] [info] [DevicesManager.cpp:476] Releasing device handle 1000
-[2026-12-12 07:21:14.191] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
-[2026-12-12 07:21:14.191] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
-[2026-12-12 07:21:14.208] [main] [info] [logic_device_node.cpp:299] enable channels
-[2026-12-12 07:21:14.210] [main] [info] [logic_device_node.cpp:270] set sample rate: 12000000, 0
-[2026-12-12 07:21:14.318] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: 8
-[2026-12-12 07:21:14.318] [main] [info] [graph_server.cpp:915] DeleteGraph( 8 )
-[2026-12-12 07:21:14.403] [main] [info] [logic_device_node.cpp:454] Start Capture
-[2026-12-12 07:21:14.403] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
-[2026-12-12 07:21:14.403] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
-[2026-12-12 07:21:14.405] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=253952, timeout=1000
-[2026-12-12 07:21:14.405] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5670, chunk_size_bytes=253952
-[2026-12-12 07:21:14.435] [usb] [error] [WindowsUsbDevice.cpp:654] Got error while waiting for overlapped event: ep=0x82, result=0, last_error=Error(50) 
-[2026-12-12 07:21:14.435] [usb] [error] [UsbDevice.cpp:81] ReadStream Error: Unknown
-[2026-12-12 07:21:14.438] [device] [error] [LogicDevice.cpp:257] Failed to send start command to device.
-[2026-12-12 07:21:14.444] [usb] [error] [WindowsUsbDevice.cpp:708] Capture failure:  Transfers(0) TransferSize(253952) HostVendor(Unknown/Other) HostName(VirtualSaleae experimental USB controller) Load(84) PhysAvail(649 MB) PhysTotal(4074 MB) PageAvail(1265 MB) PageTotal(5482 MB) VirtAvail(130022578 MB) VirtTotal(134217727 MB) 
-[2026-12-12 07:21:14.444] [usb] [info] [WindowsUsbDevice.cpp:713] Neither ETRON or VIA in use, resetting pipe.
-[2026-12-12 07:21:14.444] [usb] [info] [WindowsUsbDevice.cpp:717] WinUsb_ResetPipe worked.
-[2026-12-12 07:21:14.450] [device] [error] [LogicDevice.cpp:310] Streaming error: Unknown OtherUsbException
-[2026-12-12 07:21:14.451] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
-[2026-12-12 07:21:14.452] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1010, block_until_stopped=true
-[2026-12-12 07:21:14.457] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:14.457] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:14.457] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:14.457] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:14.457] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:14.457] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:14.457] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:14.457] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:14.457] [main] [info] [logic_device_node.cpp:641] Done processing tasks
-[2026-12-12 07:21:14.573] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=670.281 MB, proc_mem_usage=418.609 MB
-[2026-12-12 07:21:14.587] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
-[2026-12-12 07:21:15.573] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=665.133 MB, proc_mem_usage=421.387 MB
-[2026-12-12 07:21:16.574] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=665.484 MB, proc_mem_usage=422.867 MB
-[2026-12-12 07:21:17.581] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=665.738 MB, proc_mem_usage=421.930 MB
-[2026-12-12 07:21:18.467] [main] [info] [logic_device_node.cpp:270] set sample rate: 4000000, 0
-[2026-12-12 07:21:18.581] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=665.730 MB, proc_mem_usage=423.551 MB
-[2026-12-12 07:21:19.582] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=665.816 MB, proc_mem_usage=423.520 MB
-[2026-12-12 07:21:20.583] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=666.281 MB, proc_mem_usage=422.582 MB
-[2026-12-12 07:21:21.294] [main] [info] [logic_device_node.cpp:270] set sample rate: 2000000, 0
-[2026-12-12 07:21:21.584] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=667.590 MB, proc_mem_usage=420.168 MB
-[2026-12-12 07:21:22.578] [main] [info] [graph_server.cpp:832] Creating session 10
-[2026-12-12 07:21:22.585] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=667.945 MB, proc_mem_usage=420.641 MB
-[2026-12-12 07:21:22.625] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
-[2026-12-12 07:21:22.626] [main] [info] [logic_device_node.cpp:251] device release request
-[2026-12-12 07:21:22.626] [usb] [info] [DevicesManager.cpp:476] Releasing device handle 1000
-[2026-12-12 07:21:22.637] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
-[2026-12-12 07:21:22.637] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
-[2026-12-12 07:21:22.658] [main] [info] [logic_device_node.cpp:299] enable channels
-[2026-12-12 07:21:22.660] [main] [info] [logic_device_node.cpp:270] set sample rate: 2000000, 0
-[2026-12-12 07:21:22.789] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: 9
-[2026-12-12 07:21:22.789] [main] [info] [graph_server.cpp:915] DeleteGraph( 9 )
-[2026-12-12 07:21:23.107] [main] [info] [logic_device_node.cpp:454] Start Capture
-[2026-12-12 07:21:23.108] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
-[2026-12-12 07:21:23.108] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
-[2026-12-12 07:21:23.110] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=40960, timeout=1000
-[2026-12-12 07:21:23.110] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5859, chunk_size_bytes=40960
-[2026-12-12 07:21:23.586] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=665.312 MB, proc_mem_usage=428.918 MB
-[2026-12-12 07:21:24.587] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=651.918 MB, proc_mem_usage=436.441 MB
-[2026-12-12 07:21:25.599] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=651.379 MB, proc_mem_usage=439.082 MB
-[2026-12-12 07:21:26.606] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=651.273 MB, proc_mem_usage=443.895 MB
-[2026-12-12 07:21:26.931] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
-[2026-12-12 07:21:26.931] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1011, block_until_stopped=true
-[2026-12-12 07:21:26.934] [usb] [error] [WindowsUsbDevice.cpp:654] Got error while waiting for overlapped event: ep=0x82, result=0, last_error=Error(995) 
-[2026-12-12 07:21:26.934] [usb] [error] [UsbDevice.cpp:81] ReadStream Error: Unknown
-[2026-12-12 07:21:26.935] [usb] [error] [WindowsUsbDevice.cpp:708] Capture failure:  Transfers(136) TransferSize(40960) HostVendor(Unknown/Other) HostName(VirtualSaleae experimental USB controller) Load(84) PhysAvail(651 MB) PhysTotal(4074 MB) PageAvail(1201 MB) PageTotal(5482 MB) VirtAvail(130022515 MB) VirtTotal(134217727 MB) 
-[2026-12-12 07:21:26.935] [usb] [info] [WindowsUsbDevice.cpp:713] Neither ETRON or VIA in use, resetting pipe.
-[2026-12-12 07:21:26.935] [usb] [info] [WindowsUsbDevice.cpp:717] WinUsb_ResetPipe worked.
-[2026-12-12 07:21:26.980] [device] [error] [LogicDevice.cpp:310] Streaming error: Unknown OtherUsbException
-[2026-12-12 07:21:26.980] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
-[2026-12-12 07:21:26.982] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:26.982] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:26.982] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:26.982] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:26.982] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:26.982] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:26.982] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:26.982] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:26.982] [main] [info] [logic_device_node.cpp:641] Done processing tasks
-[2026-12-12 07:21:27.608] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=647.719 MB, proc_mem_usage=445.148 MB
-[2026-12-12 07:21:28.609] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=647.707 MB, proc_mem_usage=445.367 MB
-[2026-12-12 07:21:29.609] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=648.457 MB, proc_mem_usage=443.133 MB
-[2026-12-12 07:21:30.609] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=648.598 MB, proc_mem_usage=443.695 MB
-[2026-12-12 07:21:30.677] [main] [info] [logic_device_node.cpp:270] set sample rate: 8000000, 0
-[2026-12-12 07:21:31.610] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=648.496 MB, proc_mem_usage=444.031 MB
-[2026-12-12 07:21:31.901] [main] [info] [graph_server.cpp:832] Creating session 11
-[2026-12-12 07:21:31.934] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
-[2026-12-12 07:21:31.934] [main] [info] [logic_device_node.cpp:251] device release request
-[2026-12-12 07:21:31.934] [usb] [info] [DevicesManager.cpp:476] Releasing device handle 1000
-[2026-12-12 07:21:31.940] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
-[2026-12-12 07:21:31.940] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
-[2026-12-12 07:21:31.955] [main] [info] [logic_device_node.cpp:299] enable channels
-[2026-12-12 07:21:31.957] [main] [info] [logic_device_node.cpp:270] set sample rate: 8000000, 0
-[2026-12-12 07:21:32.073] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: 10
-[2026-12-12 07:21:32.073] [main] [info] [graph_server.cpp:915] DeleteGraph( 10 )
-[2026-12-12 07:21:32.164] [main] [info] [logic_device_node.cpp:454] Start Capture
-[2026-12-12 07:21:32.164] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
-[2026-12-12 07:21:32.164] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
-[2026-12-12 07:21:32.166] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=167936, timeout=1000
-[2026-12-12 07:21:32.166] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5716, chunk_size_bytes=167936
-[2026-12-12 07:21:32.624] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=628.973 MB, proc_mem_usage=461.340 MB
-[2026-12-12 07:21:33.673] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=627.324 MB, proc_mem_usage=464.480 MB
-[2026-12-12 07:21:34.680] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=626.734 MB, proc_mem_usage=466.477 MB
-[2026-12-12 07:21:35.690] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=627.238 MB, proc_mem_usage=466.320 MB
-[2026-12-12 07:21:36.678] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
-[2026-12-12 07:21:36.679] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1012, block_until_stopped=true
-[2026-12-12 07:21:36.703] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=626.066 MB, proc_mem_usage=466.391 MB
-[2026-12-12 07:21:36.707] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
-[2026-12-12 07:21:36.713] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:36.713] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:36.713] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:36.713] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:36.713] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:36.713] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:36.713] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:36.713] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
-[2026-12-12 07:21:36.713] [main] [info] [logic_device_node.cpp:641] Done processing tasks
-[2026-12-12 07:21:36.714] [main] [info] [logic_device_node.cpp:590] Received data, but not capturing
-[2026-12-12 07:21:37.705] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=641.586 MB, proc_mem_usage=444.125 MB
-[2026-12-12 07:21:38.721] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=650.910 MB, proc_mem_usage=424.191 MB
-[2026-12-12 07:21:39.723] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=660.961 MB, proc_mem_usage=424.191 MB
-[2026-12-12 07:21:40.726] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=661.188 MB, proc_mem_usage=424.191 MB
-[2026-12-12 07:21:41.738] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=661.582 MB, proc_mem_usage=425.082 MB
-[2026-12-12 07:21:42.752] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=708.707 MB, proc_mem_usage=389.434 MB
-[2026-12-12 07:21:43.755] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=709.047 MB, proc_mem_usage=389.434 MB
-[2026-12-12 07:21:44.759] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=710.258 MB, proc_mem_usage=389.434 MB
-[2026-12-12 07:21:45.763] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=711.391 MB, proc_mem_usage=389.434 MB
-[2026-12-12 07:21:46.772] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=711.613 MB, proc_mem_usage=389.434 MB
-[2026-12-12 07:21:47.778] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=711.516 MB, proc_mem_usage=389.434 MB
-[2026-12-12 07:21:48.782] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=711.773 MB, proc_mem_usage=389.434 MB
-[2026-12-12 07:21:49.789] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=711.520 MB, proc_mem_usage=389.434 MB
-[2026-12-12 07:21:50.795] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=711.465 MB, proc_mem_usage=389.434 MB
-[2026-12-12 07:21:51.802] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=711.473 MB, proc_mem_usage=389.434 MB
-[2026-12-12 07:21:52.811] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=717.270 MB, proc_mem_usage=390.223 MB
-[2026-12-12 07:21:53.815] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=713.840 MB, proc_mem_usage=390.223 MB
-[2026-12-12 07:21:54.822] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=713.359 MB, proc_mem_usage=390.238 MB
-[2026-12-12 07:21:55.828] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=713.637 MB, proc_mem_usage=390.242 MB
-[2026-12-12 07:21:56.839] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=714.305 MB, proc_mem_usage=390.246 MB
-[2026-12-12 07:21:57.845] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=714.426 MB, proc_mem_usage=390.250 MB
-[2026-12-12 07:21:58.850] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=714.703 MB, proc_mem_usage=390.254 MB
-[2026-12-12 07:21:59.858] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=714.586 MB, proc_mem_usage=390.254 MB
-[2026-12-12 07:22:00.864] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=714.250 MB, proc_mem_usage=390.258 MB
-[2026-12-12 07:22:01.871] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=714.426 MB, proc_mem_usage=390.445 MB
-[2026-12-12 07:22:02.878] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=714.465 MB, proc_mem_usage=390.445 MB
-[2026-12-12 07:22:03.889] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=712.121 MB, proc_mem_usage=390.445 MB
-[2026-12-12 07:22:04.914] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=702.566 MB, proc_mem_usage=390.445 MB
-[2026-12-12 07:22:05.941] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=702.543 MB, proc_mem_usage=390.445 MB
-[2026-12-12 07:22:06.956] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=695.598 MB, proc_mem_usage=390.445 MB
-[2026-12-12 07:22:07.961] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=696.852 MB, proc_mem_usage=390.418 MB
-[2026-12-12 07:22:08.964] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=689.879 MB, proc_mem_usage=390.418 MB
-[2026-12-12 07:22:09.971] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=690.176 MB, proc_mem_usage=390.418 MB
-[2026-12-12 07:22:10.981] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=690.078 MB, proc_mem_usage=390.418 MB
-[2026-12-12 07:22:11.988] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=690.086 MB, proc_mem_usage=390.422 MB
-[2026-12-12 07:22:12.992] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=690.938 MB, proc_mem_usage=390.402 MB
-[2026-12-12 07:22:13.997] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=691.203 MB, proc_mem_usage=390.406 MB
-[2026-12-12 07:22:15.001] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=697.469 MB, proc_mem_usage=390.410 MB
-[2026-12-12 07:22:16.009] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=697.781 MB, proc_mem_usage=390.414 MB
-[2026-12-12 07:22:17.016] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=698.004 MB, proc_mem_usage=390.414 MB
-[2026-12-12 07:22:18.019] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=697.707 MB, proc_mem_usage=390.418 MB
-[2026-12-12 07:22:19.028] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=697.719 MB, proc_mem_usage=390.422 MB
-[2026-12-12 07:22:20.036] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=697.945 MB, proc_mem_usage=390.426 MB
-[2026-12-12 07:22:21.043] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=697.582 MB, proc_mem_usage=390.434 MB
-[2026-12-12 07:22:22.061] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=697.926 MB, proc_mem_usage=390.434 MB
-[2026-12-12 07:22:23.072] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=698.203 MB, proc_mem_usage=390.441 MB
-[2026-12-12 07:22:24.090] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=706.816 MB, proc_mem_usage=390.445 MB
-[2026-12-12 07:22:25.099] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=721.617 MB, proc_mem_usage=390.449 MB
-[2026-12-12 07:22:26.105] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=634.324 MB, proc_mem_usage=390.539 MB
-[2026-12-12 07:22:27.116] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=635.473 MB, proc_mem_usage=390.539 MB
-[2026-12-12 07:22:28.120] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=627.324 MB, proc_mem_usage=390.539 MB
-[2026-12-12 07:22:29.130] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=615.148 MB, proc_mem_usage=390.539 MB
-[2026-12-12 07:22:30.135] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=612.590 MB, proc_mem_usage=390.539 MB
-[2026-12-12 07:22:31.136] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=617.762 MB, proc_mem_usage=390.668 MB
-[2026-12-12 07:22:32.139] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=611.613 MB, proc_mem_usage=390.641 MB
-[2026-12-12 07:22:33.140] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=611.801 MB, proc_mem_usage=390.641 MB
-[2026-12-12 07:22:34.151] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=615.031 MB, proc_mem_usage=390.645 MB
-[2026-12-12 07:22:35.165] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=615.227 MB, proc_mem_usage=390.645 MB
-[2026-12-12 07:22:36.171] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=615.293 MB, proc_mem_usage=390.645 MB
-[2026-12-12 07:22:37.185] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=617.332 MB, proc_mem_usage=390.645 MB
-[2026-12-12 07:22:38.195] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=617.777 MB, proc_mem_usage=390.328 MB
-[2026-12-12 07:22:39.579] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=515.262 MB, proc_mem_usage=390.328 MB
-[2026-12-12 07:22:40.588] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=515.180 MB, proc_mem_usage=390.328 MB
-[2026-12-12 07:22:41.600] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=523.477 MB, proc_mem_usage=390.328 MB
-[2026-12-12 07:22:42.605] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=512.055 MB, proc_mem_usage=390.344 MB
-[2026-12-12 07:22:43.618] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=517.504 MB, proc_mem_usage=390.352 MB
-[2026-12-12 07:22:44.620] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=521.934 MB, proc_mem_usage=390.387 MB
-[2026-12-12 07:22:45.749] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=525.527 MB, proc_mem_usage=390.391 MB
-[2026-12-12 07:22:46.759] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=520.738 MB, proc_mem_usage=390.398 MB
-[2026-12-12 07:22:47.774] [monitor] [critical] [graph_server.cpp:378] System Memory U
+[2026-12-12 07:34:33.384] [main] [info] [saleae_log.cpp:354] Logfile path set to: C:\Users\adam\AppData\Roaming\Logic\logs\2026-12-12_07-34-29_5ecbf4df-4b2e-4843-91fc-54f18baff24c\graphio.log
+[2026-12-12 07:34:33.384] [main] [critical] [saleae_log.cpp:357] Global logging level is set to: info
+[2026-12-12 07:34:35.179] [main] [info] [graph_server.cpp:832] Creating session -2
+[2026-12-12 07:34:35.301] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: -2
+[2026-12-12 07:34:35.301] [main] [info] [graph_server.cpp:915] DeleteGraph( -2 )
+[2026-12-12 07:34:35.595] [main] [info] [graph_server.cpp:832] Creating session -1
+[2026-12-12 07:34:35.980] [usb] [info] [DevicesManager.cpp:198] Resetting DevicesManager
+[2026-12-12 07:34:36.063] [usb] [info] [base_usb_manager.cpp:33] SALEAE_IGNORE_DEVICE is set to NullOpt
+[2026-12-12 07:34:36.147] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=621.043 MB, proc_mem_usage=333.051 MB
+[2026-12-12 07:34:36.184] [main] [info] [WindowsUsbDevice.cpp:1120] Found current device path in USB list, name: saleae logic usb logic analyzer
+[2026-12-12 07:34:36.189] [usb] [info] [WindowsUsbDevice.cpp:160] Usb Host type in use: Unknown/Other. Full name: VirtualSaleae experimental USB controller
+[2026-12-12 07:34:36.190] [usb] [info] [WindowsUsbDevice.cpp:258] USB Speed: USB_HIGH_SPEED
+[2026-12-12 07:34:36.191] [usb] [info] [usb_device_utils.cpp:214] IsFirmwareDownloaded
+[2026-12-12 07:34:36.191] [usb] [info] [usb_device_utils.cpp:219] 4 endpoints
+[2026-12-12 07:34:36.284] [device] [info] [LogicDevice.cpp:58] Logic Device ID: 0xffffffffffffffff
+[2026-12-12 07:34:36.285] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic/0xFFFFFFFFFFFFFFFF) from DSInitializing(msg=, progress=0%) to DSReady()
+[2026-12-12 07:34:36.285] [usb] [info] [DevicesManager.cpp:611] Total AddNewDevice took 0.2212881s
+[2026-12-12 07:34:36.303] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0xF4243) from DSInitializing(msg=, progress=0%) to DSReady()
+[2026-12-12 07:34:36.305] [device] [info] [GenericDevice.cpp:67] Updating device state (LogicPro8/0xF4244) from DSInitializing(msg=, progress=0%) to DSReady()
+[2026-12-12 07:34:36.306] [device] [info] [GenericDevice.cpp:67] Updating device state (LogicPro16/0xF4241) from DSInitializing(msg=, progress=0%) to DSReady()
+[2026-12-12 07:34:36.370] [main] [info] [graph_server.cpp:832] Creating session 0
+[2026-12-12 07:34:36.483] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
+[2026-12-12 07:34:36.489] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
+[2026-12-12 07:34:36.489] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
+[2026-12-12 07:34:36.532] [main] [info] [logic_device_node.cpp:299] enable channels
+[2026-12-12 07:34:36.671] [main] [info] [logic_device_node.cpp:270] set sample rate: 8000000, 0
+[2026-12-12 07:34:37.245] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=603.715 MB, proc_mem_usage=336.004 MB
+[2026-12-12 07:34:38.300] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=515.387 MB, proc_mem_usage=374.172 MB
+[2026-12-12 07:34:39.319] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=489.551 MB, proc_mem_usage=377.754 MB
+[2026-12-12 07:34:40.357] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=469.852 MB, proc_mem_usage=374.848 MB
+[2026-12-12 07:34:41.375] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=474.539 MB, proc_mem_usage=379.098 MB
+[2026-12-12 07:34:42.396] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=460.910 MB, proc_mem_usage=379.270 MB
+[2026-12-12 07:34:43.398] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=490.965 MB, proc_mem_usage=379.348 MB
+[2026-12-12 07:34:44.402] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=515.254 MB, proc_mem_usage=379.457 MB
+[2026-12-12 07:34:45.427] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=517.895 MB, proc_mem_usage=367.559 MB
+[2026-12-12 07:34:46.427] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=518.797 MB, proc_mem_usage=367.434 MB
+[2026-12-12 07:34:47.430] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=517.695 MB, proc_mem_usage=367.668 MB
+[2026-12-12 07:34:48.431] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=515.340 MB, proc_mem_usage=369.152 MB
+[2026-12-12 07:34:49.528] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=514.242 MB, proc_mem_usage=371.160 MB
+[2026-12-12 07:34:50.315] [main] [info] [logic_device_node.cpp:454] Start Capture
+[2026-12-12 07:34:50.316] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
+[2026-12-12 07:34:50.316] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
+[2026-12-12 07:34:50.318] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=167936, timeout=1000
+[2026-12-12 07:34:50.318] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5716, chunk_size_bytes=167936
+[2026-12-12 07:34:50.787] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=487.555 MB, proc_mem_usage=406.094 MB
+[2026-12-12 07:34:51.922] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=487.465 MB, proc_mem_usage=407.086 MB
+[2026-12-12 07:34:52.990] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=487.641 MB, proc_mem_usage=407.082 MB
+[2026-12-12 07:34:54.059] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=504.070 MB, proc_mem_usage=408.633 MB
+[2026-12-12 07:34:55.202] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=512.109 MB, proc_mem_usage=412.637 MB
+[2026-12-12 07:34:56.302] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=511.730 MB, proc_mem_usage=416.070 MB
+[2026-12-12 07:34:56.747] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
+[2026-12-12 07:34:56.747] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1001, block_until_stopped=true
+[2026-12-12 07:34:56.799] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
+[2026-12-12 07:34:56.807] [main] [info] [logic_device_node.cpp:590] Received data, but not capturing
+[2026-12-12 07:34:56.807] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:34:56.807] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:34:56.807] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:34:56.807] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:34:56.807] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:34:56.807] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:34:56.807] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:34:56.807] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:34:56.807] [main] [info] [logic_device_node.cpp:641] Done processing tasks
+[2026-12-12 07:34:57.313] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=531.469 MB, proc_mem_usage=395.688 MB
+[2026-12-12 07:34:58.368] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=528.699 MB, proc_mem_usage=397.016 MB
+[2026-12-12 07:34:59.418] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=526.312 MB, proc_mem_usage=397.098 MB
+[2026-12-12 07:35:00.149] [main] [info] [logic_device_node.cpp:270] set sample rate: 16000000, 0
+[2026-12-12 07:35:00.419] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=529.195 MB, proc_mem_usage=397.840 MB
+[2026-12-12 07:35:01.447] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=516.301 MB, proc_mem_usage=398.059 MB
+[2026-12-12 07:35:02.447] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=574.055 MB, proc_mem_usage=395.711 MB
+[2026-12-12 07:35:02.487] [main] [info] [graph_server.cpp:832] Creating session 1
+[2026-12-12 07:35:02.552] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
+[2026-12-12 07:35:02.553] [main] [info] [logic_device_node.cpp:251] device release request
+[2026-12-12 07:35:02.553] [usb] [info] [DevicesManager.cpp:476] Releasing device handle 1000
+[2026-12-12 07:35:02.563] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
+[2026-12-12 07:35:02.563] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
+[2026-12-12 07:35:02.593] [main] [info] [logic_device_node.cpp:299] enable channels
+[2026-12-12 07:35:02.595] [main] [info] [logic_device_node.cpp:270] set sample rate: 16000000, 0
+[2026-12-12 07:35:02.777] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: 0
+[2026-12-12 07:35:02.777] [main] [info] [graph_server.cpp:915] DeleteGraph( 0 )
+[2026-12-12 07:35:02.909] [main] [info] [logic_device_node.cpp:454] Start Capture
+[2026-12-12 07:35:02.910] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
+[2026-12-12 07:35:02.910] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
+[2026-12-12 07:35:02.911] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=339968, timeout=1000
+[2026-12-12 07:35:02.911] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5647, chunk_size_bytes=339968
+[2026-12-12 07:35:03.464] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=517.270 MB, proc_mem_usage=451.016 MB
+[2026-12-12 07:35:04.476] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=515.699 MB, proc_mem_usage=452.246 MB
+[2026-12-12 07:35:05.476] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=515.520 MB, proc_mem_usage=454.395 MB
+[2026-12-12 07:35:06.551] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=516.789 MB, proc_mem_usage=457.449 MB
+[2026-12-12 07:35:06.988] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
+[2026-12-12 07:35:06.988] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1002, block_until_stopped=true
+[2026-12-12 07:35:07.030] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
+[2026-12-12 07:35:07.038] [main] [info] [logic_device_node.cpp:590] Received data, but not capturing
+[2026-12-12 07:35:07.039] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:07.039] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:07.039] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:07.039] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:07.039] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:07.039] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:07.039] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:07.039] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:07.039] [main] [info] [logic_device_node.cpp:641] Done processing tasks
+[2026-12-12 07:35:07.564] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=550.152 MB, proc_mem_usage=424.062 MB
+[2026-12-12 07:35:08.567] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=546.473 MB, proc_mem_usage=425.551 MB
+[2026-12-12 07:35:09.128] [main] [info] [logic_device_node.cpp:270] set sample rate: 24000000, 0
+[2026-12-12 07:35:09.568] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=556.539 MB, proc_mem_usage=425.898 MB
+[2026-12-12 07:35:10.568] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=554.203 MB, proc_mem_usage=427.309 MB
+[2026-12-12 07:35:11.154] [main] [info] [graph_server.cpp:832] Creating session 2
+[2026-12-12 07:35:11.187] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
+[2026-12-12 07:35:11.187] [main] [info] [logic_device_node.cpp:251] device release request
+[2026-12-12 07:35:11.188] [usb] [info] [DevicesManager.cpp:476] Releasing device handle 1000
+[2026-12-12 07:35:11.194] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
+[2026-12-12 07:35:11.194] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
+[2026-12-12 07:35:11.227] [main] [info] [logic_device_node.cpp:299] enable channels
+[2026-12-12 07:35:11.229] [main] [info] [logic_device_node.cpp:270] set sample rate: 24000000, 0
+[2026-12-12 07:35:11.377] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: 1
+[2026-12-12 07:35:11.377] [main] [info] [graph_server.cpp:915] DeleteGraph( 1 )
+[2026-12-12 07:35:11.511] [main] [info] [logic_device_node.cpp:454] Start Capture
+[2026-12-12 07:35:11.512] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
+[2026-12-12 07:35:11.512] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
+[2026-12-12 07:35:11.513] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=512000, timeout=1000
+[2026-12-12 07:35:11.513] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5625, chunk_size_bytes=512000
+[2026-12-12 07:35:11.563] [usb] [error] [WindowsUsbDevice.cpp:654] Got error while waiting for overlapped event: ep=0x82, result=0, last_error=Error(50) 
+[2026-12-12 07:35:11.563] [usb] [error] [UsbDevice.cpp:81] ReadStream Error: Unknown
+[2026-12-12 07:35:11.609] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=502.926 MB, proc_mem_usage=497.090 MB
+[2026-12-12 07:35:12.172] [device] [error] [LogicDevice.cpp:257] Failed to send start command to device.
+[2026-12-12 07:35:12.177] [usb] [error] [WindowsUsbDevice.cpp:708] Capture failure:  Transfers(0) TransferSize(512000) HostVendor(Unknown/Other) HostName(VirtualSaleae experimental USB controller) Load(88) PhysAvail(481 MB) PhysTotal(4074 MB) PageAvail(1207 MB) PageTotal(5482 MB) VirtAvail(130022568 MB) VirtTotal(134217727 MB) 
+[2026-12-12 07:35:12.177] [usb] [info] [WindowsUsbDevice.cpp:713] Neither ETRON or VIA in use, resetting pipe.
+[2026-12-12 07:35:12.177] [usb] [info] [WindowsUsbDevice.cpp:717] WinUsb_ResetPipe worked.
+[2026-12-12 07:35:12.181] [device] [error] [LogicDevice.cpp:310] Streaming error: Unknown OtherUsbException
+[2026-12-12 07:35:12.181] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
+[2026-12-12 07:35:12.192] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1003, block_until_stopped=true
+[2026-12-12 07:35:12.192] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:12.192] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:12.192] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:12.192] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:12.192] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:12.192] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:12.192] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:12.192] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:12.192] [main] [info] [logic_device_node.cpp:641] Done processing tasks
+[2026-12-12 07:35:12.326] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
+[2026-12-12 07:35:12.609] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=530.812 MB, proc_mem_usage=463.250 MB
+[2026-12-12 07:35:13.610] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=515.613 MB, proc_mem_usage=463.398 MB
+[2026-12-12 07:35:14.611] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=515.797 MB, proc_mem_usage=465.973 MB
+[2026-12-12 07:35:15.614] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=520.465 MB, proc_mem_usage=469.633 MB
+[2026-12-12 07:35:16.127] [main] [info] [graph_server.cpp:832] Creating session 3
+[2026-12-12 07:35:16.213] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
+[2026-12-12 07:35:16.214] [main] [info] [logic_device_node.cpp:251] device release request
+[2026-12-12 07:35:16.214] [usb] [info] [DevicesManager.cpp:476] Releasing device handle 1000
+[2026-12-12 07:35:16.265] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
+[2026-12-12 07:35:16.265] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
+[2026-12-12 07:35:16.337] [main] [info] [logic_device_node.cpp:299] enable channels
+[2026-12-12 07:35:16.368] [main] [info] [logic_device_node.cpp:270] set sample rate: 24000000, 0
+[2026-12-12 07:35:16.615] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=535.578 MB, proc_mem_usage=472.922 MB
+[2026-12-12 07:35:16.691] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: 2
+[2026-12-12 07:35:16.691] [main] [info] [graph_server.cpp:915] DeleteGraph( 2 )
+[2026-12-12 07:35:16.911] [main] [info] [logic_device_node.cpp:454] Start Capture
+[2026-12-12 07:35:16.911] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
+[2026-12-12 07:35:16.911] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
+[2026-12-12 07:35:16.915] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=512000, timeout=1000
+[2026-12-12 07:35:16.915] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5625, chunk_size_bytes=512000
+[2026-12-12 07:35:16.993] [usb] [error] [WindowsUsbDevice.cpp:654] Got error while waiting for overlapped event: ep=0x82, result=0, last_error=Error(50) 
+[2026-12-12 07:35:16.993] [usb] [error] [UsbDevice.cpp:81] ReadStream Error: Unknown
+[2026-12-12 07:35:16.997] [device] [error] [LogicDevice.cpp:257] Failed to send start command to device.
+[2026-12-12 07:35:17.006] [usb] [error] [WindowsUsbDevice.cpp:708] Capture failure:  Transfers(0) TransferSize(512000) HostVendor(Unknown/Other) HostName(VirtualSaleae experimental USB controller) Load(87) PhysAvail(497 MB) PhysTotal(4074 MB) PageAvail(1180 MB) PageTotal(5482 MB) VirtAvail(130022552 MB) VirtTotal(134217727 MB) 
+[2026-12-12 07:35:17.006] [usb] [info] [WindowsUsbDevice.cpp:713] Neither ETRON or VIA in use, resetting pipe.
+[2026-12-12 07:35:17.006] [usb] [info] [WindowsUsbDevice.cpp:717] WinUsb_ResetPipe worked.
+[2026-12-12 07:35:17.007] [device] [error] [LogicDevice.cpp:310] Streaming error: Unknown OtherUsbException
+[2026-12-12 07:35:17.007] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
+[2026-12-12 07:35:17.017] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1004, block_until_stopped=true
+[2026-12-12 07:35:17.017] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:17.017] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:17.017] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:17.017] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:17.017] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:17.017] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:17.017] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:17.017] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:17.017] [main] [info] [logic_device_node.cpp:641] Done processing tasks
+[2026-12-12 07:35:17.098] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
+[2026-12-12 07:35:17.617] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=594.887 MB, proc_mem_usage=478.621 MB
+[2026-12-12 07:35:18.617] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=650.848 MB, proc_mem_usage=479.176 MB
+[2026-12-12 07:35:19.617] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=644.688 MB, proc_mem_usage=480.570 MB
+[2026-12-12 07:35:20.618] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=645.688 MB, proc_mem_usage=481.566 MB
+[2026-12-12 07:35:20.802] [main] [info] [logic_device_node.cpp:270] set sample rate: 16000000, 0
+[2026-12-12 07:35:21.619] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=644.711 MB, proc_mem_usage=481.770 MB
+[2026-12-12 07:35:22.619] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=647.719 MB, proc_mem_usage=480.746 MB
+[2026-12-12 07:35:23.620] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=644.602 MB, proc_mem_usage=480.750 MB
+[2026-12-12 07:35:24.010] [main] [info] [graph_server.cpp:832] Creating session 4
+[2026-12-12 07:35:24.081] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
+[2026-12-12 07:35:24.082] [main] [info] [logic_device_node.cpp:251] device release request
+[2026-12-12 07:35:24.082] [usb] [info] [DevicesManager.cpp:476] Releasing device handle 1000
+[2026-12-12 07:35:24.097] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
+[2026-12-12 07:35:24.097] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
+[2026-12-12 07:35:24.126] [main] [info] [logic_device_node.cpp:299] enable channels
+[2026-12-12 07:35:24.129] [main] [info] [logic_device_node.cpp:270] set sample rate: 16000000, 0
+[2026-12-12 07:35:24.278] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: 3
+[2026-12-12 07:35:24.278] [main] [info] [graph_server.cpp:915] DeleteGraph( 3 )
+[2026-12-12 07:35:24.456] [main] [info] [logic_device_node.cpp:454] Start Capture
+[2026-12-12 07:35:24.457] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 8
+[2026-12-12 07:35:24.457] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 0
+[2026-12-12 07:35:24.458] [usb] [info] [WindowsUsbDevice.cpp:384] Starting bulk read thread, transfer_size=339968, timeout=1000
+[2026-12-12 07:35:24.458] [usb] [info] [memory_pool.cpp:34] Memory pool created with max_chunks=5647, chunk_size_bytes=339968
+[2026-12-12 07:35:24.621] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=613.180 MB, proc_mem_usage=522.609 MB
+[2026-12-12 07:35:25.626] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=604.160 MB, proc_mem_usage=524.066 MB
+[2026-12-12 07:35:26.645] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=599.055 MB, proc_mem_usage=524.270 MB
+[2026-12-12 07:35:27.677] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=599.219 MB, proc_mem_usage=524.801 MB
+[2026-12-12 07:35:27.895] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
+[2026-12-12 07:35:27.895] [usb] [info] [UsbDevice.cpp:195] Stopping bulk read stream 1005, block_until_stopped=true
+[2026-12-12 07:35:27.945] [usb] [info] [WindowsUsbDevice.cpp:738] Done with usb stream
+[2026-12-12 07:35:27.953] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:27.953] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:27.953] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:27.953] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:27.953] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:27.953] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:27.953] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:27.953] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 07:35:27.953] [main] [info] [logic_device_node.cpp:641] Done processing tasks
+[2026-12-12 07:35:27.954] [main] [info] [logic_device_node.cpp:590] Received data, but not capturing
+[2026-12-12 07:35:28.677] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=631.977 MB, proc_mem_usage=484.484 MB
+[2026-12-12 07:35:29.677] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=632.273 MB, proc_mem_usage=484.312 MB
+[2026-12-12 07:35:30.682] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=652.102 MB, proc_mem_usage=458.023 MB
+[2026-12-12 07:35:31.687] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=656.020 MB, proc_mem_usage=458.023 MB
+[2026-12-12 07:35:32.696] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=656.344 MB, proc_mem_usage=458.023 MB
+[2026-12-12 07:35:33.703] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=656.707 MB, proc_mem_usage=457.969 MB
+[2026-12-12 07:35:34.706] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=659.477 MB, proc_mem_usage=457.836 MB
+[2026-12-12 07:35:35.712] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=663.973 MB, proc_mem_usage=453.574 MB
+[2026-12-12 07:35:36.717] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=664.891 MB, proc_mem_usage=453.574 MB
+[2026-12-12 07:35:37.723] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=665.262 MB, proc_mem_usage=453.574 MB
+[2026-12-12 07:35:38.729] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=665.527 MB, proc_mem_usage=453.574 MB
+[2026-12-12 07:35:39.736] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=665.480 MB, proc_mem_usage=453.574 MB
+[2026-12-12 07:35:40.741] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=665.453 MB, proc_mem_usage=453.574 MB
+[2026-12-12 07:35:41.744] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=727.762 MB, proc_mem_usage=390.930 MB
+[2026-12-12 07:35:42.750] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=727.594 MB, proc_mem_usage=390.930 MB
+[2026-12-12 07:35:43.756] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=726.512 MB, proc_mem_usage=390.223 MB
+[2026-12-12 07:35:44.761] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=726.516 MB, proc_mem_usage=390.223 MB
+[2026-12-12 07:35:45.765] [monitor] [critical] [graph_server.cpp:378] System Memory 

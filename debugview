@@ -1,8 +1,6 @@
-CcRegistryChangeCallback: Processed "\Registry\Machine\System\CurrentControlSet\Control\Session Manager\Memory Management", TickDiff=921601
-CcRegistryChangeCallback: Watch queued "\Registry\Machine\System\CurrentControlSet\Control\Session Manager\Memory Management"
-VirtualSaleae: physical idle quiet twice status=00000000 bytes=0
+Closing PosixDeleteHandle, FCB=0xFFFF938FB0160010
 VirtualSaleae: physical Combo8 configured
-VirtualSaleae: v0.16 virtual device plugged in (native clock, no port reset)
+VirtualSaleae: v0.17 virtual device plugged in (8 async reads, native clock, no port reset)
 VirtualSaleae: configured fixed_mhz=0 B1_bytes=4
 VirtualSaleae: EP0 #1 type=80 req=00 value=0000 index=0000 len=2
 VirtualSaleae: EP0 complete status=00000000 bytes=2
@@ -18,135 +16,20 @@ VirtualSaleae: EP01 complete status=00000000 bytes=5
 VirtualSaleae: EP81 IN len=512 data[0]=
 VirtualSaleae: EP81 reply len=8 first=D7
 VirtualSaleae: EP81 complete status=00000000 bytes=8
-VirtualSaleae: EP01 OUT len=2 data[2]=D5 DA 
-VirtualSaleae: EP01 decoded op=01 arg=0B len=2
-VirtualSaleae: physical idle quiet twice status=00000000 bytes=0
-VirtualSaleae: drain reads=2 quiet=2 elapsed_ms=30
-VirtualSaleae: physical B1 START status=00000000 bytes=4
-VirtualSaleae: start 4000000 Hz, physical=4000000 Hz, factor 1
-VirtualSaleae: EP01 complete status=00000000 bytes=2
-VirtualSaleae: EP01 OUT len=1 data[1]=D8 
-VirtualSaleae: EP01 decoded op=02 arg=00 len=1
-VirtualSaleae: stop C0000120 captured=10321920 delivered=10158080 queued=163840
-VirtualSaleae: virtual STOP complete; idle physical drain enabled; no port reset
-VirtualSaleae: EP01 complete status=00000000 bytes=1
 VirtualSaleae: EP01 OUT len=2 data[2]=D5 D4 
 VirtualSaleae: EP01 decoded op=01 arg=05 len=2
-VirtualSaleae: native reconfigure old=4000000 desired=8000000
 VirtualSaleae: physical idle quiet twice status=00000000 bytes=0
-VirtualSaleae: drain reads=215 quiet=2 elapsed_ms=87
+VirtualSaleae: drain reads=2 quiet=2 elapsed_ms=31
 VirtualSaleae: physical B1 START status=00000000 bytes=4
 VirtualSaleae: start 8000000 Hz, physical=8000000 Hz, factor 1
 VirtualSaleae: EP01 complete status=00000000 bytes=2
-VirtualSaleae: physical bulk read status=C00000B5 bytes=0
-VirtualSaleae: stop C00000B5 captured=11612160 delivered=11587584 queued=0
-VirtualSaleae: read failed c00000b5
+VirtualSaleae: stop C0000120 captured=51072000 delivered=50884608 queued=107520
+VirtualSaleae: read failed c0000120
 VirtualSaleae: EP01 OUT len=1 data[1]=D8 
 VirtualSaleae: EP01 decoded op=02 arg=00 len=1
 VirtualSaleae: virtual STOP complete; idle physical drain enabled; no port reset
 VirtualSaleae: EP01 complete status=00000000 bytes=1
 VirtualSaleae: physical idle quiet twice status=00000000 bytes=0
-[0004:077c]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
-VirtualSaleae: EP01 OUT len=2 data[2]=D5 E0 
-VirtualSaleae: EP01 decoded op=01 arg=01 len=2
-VirtualSaleae: EP01 complete status=C00000BB bytes=0
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP01 OUT len=1 data[1]=D8 
-VirtualSaleae: EP01 decoded op=02 arg=00 len=1
-VirtualSaleae: virtual STOP complete; idle physical drain enabled; no port reset
-VirtualSaleae: EP01 complete status=00000000 bytes=1
-[0004:1b90]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
-VirtualSaleae: EP01 OUT len=2 data[2]=D5 E0 
-VirtualSaleae: EP01 decoded op=01 arg=01 len=2
-VirtualSaleae: EP01 complete status=C00000BB bytes=0
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=512000 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP01 OUT len=1 data[1]=D8 
-VirtualSaleae: EP01 decoded op=02 arg=00 len=1
-VirtualSaleae: virtual STOP complete; idle physical drain enabled; no port reset
-VirtualSaleae: EP01 complete status=00000000 bytes=1
-[0004:1ad0]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
 VirtualSaleae: EP01 OUT len=2 data[2]=D5 D5 
 VirtualSaleae: EP01 decoded op=01 arg=02 len=2
 VirtualSaleae: native reconfigure old=8000000 desired=16000000
@@ -155,17 +38,199 @@ VirtualSaleae: drain reads=2 quiet=2 elapsed_ms=30
 VirtualSaleae: physical B1 START status=00000000 bytes=4
 VirtualSaleae: start 16000000 Hz, physical=16000000 Hz, factor 1
 VirtualSaleae: EP01 complete status=00000000 bytes=2
-VirtualSaleae: physical bulk read status=C00000B5 bytes=0
-VirtualSaleae: stop C00000B5 captured=967680 delivered=679936 queued=0
-VirtualSaleae: read failed c00000b5
-VirtualSaleae: EP82 IN len=339968 data[0]=
-VirtualSaleae: read failed c00000b5
+VirtualSaleae: stop C0000120 captured=62361600 delivered=62214144 queued=107520
+VirtualSaleae: read failed c0000120
 VirtualSaleae: EP01 OUT len=1 data[1]=D8 
 VirtualSaleae: EP01 decoded op=02 arg=00 len=1
 VirtualSaleae: virtual STOP complete; idle physical drain enabled; no port reset
 VirtualSaleae: EP01 complete status=00000000 bytes=1
 VirtualSaleae: physical idle quiet twice status=00000000 bytes=0
-[0004:077c]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
+VirtualSaleae: EP01 OUT len=2 data[2]=D5 E0 
+VirtualSaleae: EP01 decoded op=01 arg=01 len=2
+VirtualSaleae: EP01 complete status=C00000BB bytes=0
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP01 OUT len=1 data[1]=D8 
+VirtualSaleae: EP01 decoded op=02 arg=00 len=1
+VirtualSaleae: virtual STOP complete; idle physical drain enabled; no port reset
+VirtualSaleae: EP01 complete status=00000000 bytes=1
+VirtualSaleae: EP01 OUT len=2 data[2]=D5 E0 
+VirtualSaleae: EP01 decoded op=01 arg=01 len=2
+VirtualSaleae: EP01 complete status=C00000BB bytes=0
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP82 IN len=512000 data[0]=
+VirtualSaleae: read failed c00000bb
+VirtualSaleae: EP01 OUT len=1 data[1]=D8 
+VirtualSaleae: EP01 decoded op=02 arg=00 len=1
+VirtualSaleae: virtual STOP complete; idle physical drain enabled; no port reset
+VirtualSaleae: EP01 complete status=00000000 bytes=1
 VirtualSaleae: EP01 OUT len=2 data[2]=D5 D5 
 VirtualSaleae: EP01 decoded op=01 arg=02 len=2
 VirtualSaleae: physical idle quiet twice status=00000000 bytes=0
@@ -173,95 +238,10 @@ VirtualSaleae: drain reads=2 quiet=2 elapsed_ms=30
 VirtualSaleae: physical B1 START status=00000000 bytes=4
 VirtualSaleae: start 16000000 Hz, physical=16000000 Hz, factor 1
 VirtualSaleae: EP01 complete status=00000000 bytes=2
-VirtualSaleae: physical bulk read status=C00000B5 bytes=0
-VirtualSaleae: stop C00000B5 captured=2257920 delivered=2039808 queued=0
-VirtualSaleae: read failed c00000b5
-VirtualSaleae: EP82 IN len=339968 data[0]=
-VirtualSaleae: read failed c00000b5
+VirtualSaleae: stop C0000120 captured=54297600 delivered=54054912 queued=107520
+VirtualSaleae: read failed c0000120
 VirtualSaleae: EP01 OUT len=1 data[1]=D8 
 VirtualSaleae: EP01 decoded op=02 arg=00 len=1
-VirtualSaleae: virtual STOP complete; idle physical drain enabled; no port reset
-VirtualSaleae: EP01 complete status=00000000 bytes=1
-VirtualSaleae: physical idle quiet twice status=00000000 bytes=0
-[0004:1ad0]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
-VirtualSaleae: EP01 OUT len=2 data[2]=D5 D4 
-VirtualSaleae: EP01 decoded op=01 arg=05 len=2
-VirtualSaleae: native reconfigure old=16000000 desired=8000000
-VirtualSaleae: physical idle quiet twice status=00000000 bytes=0
-VirtualSaleae: drain reads=2 quiet=2 elapsed_ms=30
-VirtualSaleae: physical B1 START status=00000000 bytes=4
-VirtualSaleae: start 8000000 Hz, physical=8000000 Hz, factor 1
-VirtualSaleae: EP01 complete status=00000000 bytes=2
-[0004:1ad0]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
-VirtualSaleae: physical bulk read status=C00000B5 bytes=0
-VirtualSaleae: stop C00000B5 captured=26019840 delivered=25862144 queued=0
-VirtualSaleae: read failed c00000b5
-VirtualSaleae: EP82 IN len=167936 data[0]=
-VirtualSaleae: read failed c00000b5
-VirtualSaleae: EP01 OUT len=1 data[1]=D8 
-VirtualSaleae: EP01 decoded op=02 arg=00 len=1
-VirtualSaleae: virtual STOP complete; idle physical drain enabled; no port reset
-VirtualSaleae: EP01 complete status=00000000 bytes=1
-VirtualSaleae: physical idle quiet twice status=00000000 bytes=0
-VirtualSaleae: EP01 OUT len=2 data[2]=D5 D4 
-VirtualSaleae: EP01 decoded op=01 arg=05 len=2
-VirtualSaleae: physical idle quiet twice status=00000000 bytes=0
-VirtualSaleae: drain reads=2 quiet=2 elapsed_ms=32
-VirtualSaleae: physical B1 START status=00000000 bytes=4
-VirtualSaleae: start 8000000 Hz, physical=8000000 Hz, factor 1
-VirtualSaleae: EP01 complete status=00000000 bytes=2
-VirtualSaleae: EP01 OUT len=1 data[1]=D8 
-VirtualSaleae: EP01 decoded op=02 arg=00 len=1
-VirtualSaleae: stop C0000120 captured=45480960 delivered=45342720 queued=138240
-VirtualSaleae: virtual STOP complete; idle physical drain enabled; no port reset
-VirtualSaleae: EP01 complete status=00000000 bytes=1
-VirtualSaleae: physical idle quiet twice status=00000000 bytes=0
-VirtualSaleae: EP01 OUT len=2 data[2]=D5 E2 
-VirtualSaleae: EP01 decoded op=01 arg=03 len=2
-VirtualSaleae: EP01 complete status=C00000BB bytes=0
-VirtualSaleae: EP82 IN len=253952 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=253952 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP01 OUT len=1 data[1]=D8 
-VirtualSaleae: EP01 decoded op=02 arg=00 len=1
-VirtualSaleae: virtual STOP complete; idle physical drain enabled; no port reset
-VirtualSaleae: EP01 complete status=00000000 bytes=1
-VirtualSaleae: EP01 OUT len=2 data[2]=D5 E2 
-VirtualSaleae: EP01 decoded op=01 arg=03 len=2
-VirtualSaleae: EP01 complete status=C00000BB bytes=0
-VirtualSaleae: EP82 IN len=253952 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP82 IN len=253952 data[0]=
-VirtualSaleae: read failed c00000bb
-VirtualSaleae: EP01 OUT len=1 data[1]=D8 
-VirtualSaleae: EP01 decoded op=02 arg=00 len=1
-VirtualSaleae: virtual STOP complete; idle physical drain enabled; no port reset
-VirtualSaleae: EP01 complete status=00000000 bytes=1
-VirtualSaleae: EP01 OUT len=2 data[2]=D5 E6 
-VirtualSaleae: EP01 decoded op=01 arg=17 len=2
-VirtualSaleae: native reconfigure old=8000000 desired=2000000
-VirtualSaleae: physical idle quiet twice status=00000000 bytes=0
-VirtualSaleae: drain reads=2 quiet=2 elapsed_ms=30
-VirtualSaleae: physical B1 START status=00000000 bytes=4
-VirtualSaleae: start 2000000 Hz, physical=2000000 Hz, factor 1
-VirtualSaleae: EP01 complete status=00000000 bytes=2
-VirtualSaleae: EP01 OUT len=1 data[1]=D8 
-VirtualSaleae: EP01 decoded op=02 arg=00 len=1
-VirtualSaleae: stop C0000120 captured=7418880 delivered=5570560 queued=1848320
-VirtualSaleae: virtual STOP complete; idle physical drain enabled; no port reset
-VirtualSaleae: EP01 complete status=00000000 bytes=1
-VirtualSaleae: EP01 OUT len=2 data[2]=D5 D4 
-VirtualSaleae: EP01 decoded op=01 arg=05 len=2
-VirtualSaleae: native reconfigure old=2000000 desired=8000000
-VirtualSaleae: physical idle quiet twice status=00000000 bytes=0
-VirtualSaleae: drain reads=1058 quiet=2 elapsed_ms=250
-VirtualSaleae: physical B1 START status=00000000 bytes=4
-VirtualSaleae: start 8000000 Hz, physical=8000000 Hz, factor 1
-VirtualSaleae: EP01 complete status=00000000 bytes=2
-VirtualSaleae: EP01 OUT len=1 data[1]=D8 
-VirtualSaleae: EP01 decoded op=02 arg=00 len=1
-VirtualSaleae: stop C0000120 captured=33116160 delivered=32915456 queued=200704
 VirtualSaleae: virtual STOP complete; idle physical drain enabled; no port reset
 VirtualSaleae: EP01 complete status=00000000 bytes=1
 VirtualSaleae: physical idle quiet twice status=00000000 bytes=0
