@@ -1,134 +1,162 @@
-[2026-12-12 14:51:58.292] [main] [info] [saleae_log.cpp:354] Logfile path set to: C:\Users\adam\AppData\Roaming\Logic\logs\2026-12-12_14-51-54_49d85302-4c03-46c3-b544-60d85f611692\graphio.log
-[2026-12-12 14:51:58.292] [main] [critical] [saleae_log.cpp:357] Global logging level is set to: info
-[2026-12-12 14:51:59.755] [main] [info] [graph_server.cpp:832] Creating session -2
-[2026-12-12 14:51:59.844] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: -2
-[2026-12-12 14:51:59.844] [main] [info] [graph_server.cpp:915] DeleteGraph( -2 )
-[2026-12-12 14:52:00.170] [main] [info] [graph_server.cpp:832] Creating session -1
-[2026-12-12 14:52:00.212] [usb] [info] [DevicesManager.cpp:198] Resetting DevicesManager
-[2026-12-12 14:52:00.301] [usb] [info] [base_usb_manager.cpp:33] SALEAE_IGNORE_DEVICE is set to NullOpt
-[2026-12-12 14:52:00.509] [main] [info] [WindowsUsbDevice.cpp:1120] Found current device path in USB list, name: saleae logic 8 usb logic analyzer
-[2026-12-12 14:52:00.513] [usb] [info] [WindowsUsbDevice.cpp:160] Usb Host type in use: Unknown/Other. Full name: VirtualLogic8 diagnostic Logic 8 USB controller
-[2026-12-12 14:52:00.514] [usb] [info] [WindowsUsbDevice.cpp:258] USB Speed: USB_HIGH_SPEED
-[2026-12-12 14:52:00.514] [usb] [info] [usb_device_utils.cpp:214] IsFirmwareDownloaded
-[2026-12-12 14:52:00.514] [usb] [info] [usb_device_utils.cpp:219] 4 endpoints
-[2026-12-12 14:52:00.809] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=637.691 MB, proc_mem_usage=310.223 MB
-[2026-12-12 14:52:01.166] [device] [info] [LogicGraduateDevice.cpp:59] Logic 8 Device ID: 0x21384349474f4c56
-[2026-12-12 14:52:01.197] [device] [info] [LogicGraduateDevice.cpp:78] Hardware revision: 0.0.0
-[2026-12-12 14:52:01.220] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=0%) to DSInitializing(msg=, progress=39.011094683235356%)
-[2026-12-12 14:52:01.828] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=617.094 MB, proc_mem_usage=335.348 MB
-[2026-12-12 14:52:02.842] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=624.996 MB, proc_mem_usage=335.406 MB
-[2026-12-12 14:52:03.857] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=619.777 MB, proc_mem_usage=335.410 MB
-[2026-12-12 14:52:04.864] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=607.156 MB, proc_mem_usage=335.418 MB
-[2026-12-12 14:52:05.878] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=597.406 MB, proc_mem_usage=335.422 MB
-[2026-12-12 14:52:06.916] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=599.898 MB, proc_mem_usage=327.887 MB
-[2026-12-12 14:52:07.918] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=597.508 MB, proc_mem_usage=327.930 MB
-[2026-12-12 14:52:08.920] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=596.004 MB, proc_mem_usage=327.605 MB
-[2026-12-12 14:52:09.301] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=39.011094683235356%) to DSInitializing(msg=, progress=44.014796822379466%)
-[2026-12-12 14:52:09.934] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=597.910 MB, proc_mem_usage=327.965 MB
-[2026-12-12 14:52:10.952] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=600.598 MB, proc_mem_usage=327.969 MB
-[2026-12-12 14:52:11.966] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=597.285 MB, proc_mem_usage=327.977 MB
-[2026-12-12 14:52:12.968] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=597.691 MB, proc_mem_usage=327.980 MB
-[2026-12-12 14:52:13.972] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=599.109 MB, proc_mem_usage=327.984 MB
-[2026-12-12 14:52:14.973] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=597.781 MB, proc_mem_usage=327.660 MB
-[2026-12-12 14:52:15.975] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=603.734 MB, proc_mem_usage=321.023 MB
-[2026-12-12 14:52:16.982] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=601.641 MB, proc_mem_usage=321.027 MB
-[2026-12-12 14:52:17.661] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=44.014796822379466%) to DSInitializing(msg=, progress=49.01849896152357%)
-[2026-12-12 14:52:18.044] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=599.676 MB, proc_mem_usage=321.031 MB
-[2026-12-12 14:52:19.046] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=663.574 MB, proc_mem_usage=321.449 MB
-[2026-12-12 14:52:20.054] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=656.023 MB, proc_mem_usage=321.457 MB
-[2026-12-12 14:52:21.061] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=656.262 MB, proc_mem_usage=321.461 MB
-[2026-12-12 14:52:22.071] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=656.445 MB, proc_mem_usage=321.465 MB
-[2026-12-12 14:52:23.078] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=658.539 MB, proc_mem_usage=321.469 MB
-[2026-12-12 14:52:24.086] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=658.551 MB, proc_mem_usage=321.148 MB
-[2026-12-12 14:52:25.094] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=661.488 MB, proc_mem_usage=321.289 MB
-[2026-12-12 14:52:25.542] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=49.01849896152357%) to DSInitializing(msg=, progress=54.02220110066768%)
-[2026-12-12 14:52:26.109] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=676.539 MB, proc_mem_usage=306.949 MB
-[2026-12-12 14:52:27.116] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=676.250 MB, proc_mem_usage=307.109 MB
-[2026-12-12 14:52:28.124] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=677.859 MB, proc_mem_usage=307.113 MB
-[2026-12-12 14:52:29.132] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=679.500 MB, proc_mem_usage=307.117 MB
-[2026-12-12 14:52:30.134] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=678.930 MB, proc_mem_usage=307.711 MB
-[2026-12-12 14:52:31.136] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=678.871 MB, proc_mem_usage=307.426 MB
-[2026-12-12 14:52:32.146] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=679.297 MB, proc_mem_usage=307.438 MB
-[2026-12-12 14:52:32.674] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=54.02220110066768%) to DSInitializing(msg=, progress=59.02590323981178%)
-[2026-12-12 14:52:33.156] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=679.098 MB, proc_mem_usage=307.883 MB
-[2026-12-12 14:52:34.165] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=681.938 MB, proc_mem_usage=307.891 MB
-[2026-12-12 14:52:35.172] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=681.316 MB, proc_mem_usage=307.844 MB
-[2026-12-12 14:52:36.180] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=676.297 MB, proc_mem_usage=307.844 MB
-[2026-12-12 14:52:37.188] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=667.965 MB, proc_mem_usage=307.848 MB
-[2026-12-12 14:52:38.197] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=668.574 MB, proc_mem_usage=307.586 MB
-[2026-12-12 14:52:39.205] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=669.156 MB, proc_mem_usage=307.590 MB
-[2026-12-12 14:52:39.876] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=59.02590323981178%) to DSInitializing(msg=, progress=64.02960537895589%)
-[2026-12-12 14:52:40.214] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=669.090 MB, proc_mem_usage=308.008 MB
-[2026-12-12 14:52:41.222] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=677.344 MB, proc_mem_usage=308.012 MB
-[2026-12-12 14:52:42.230] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=677.637 MB, proc_mem_usage=308.016 MB
-[2026-12-12 14:52:43.238] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=677.445 MB, proc_mem_usage=308.020 MB
-[2026-12-12 14:52:44.245] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=677.633 MB, proc_mem_usage=308.023 MB
-[2026-12-12 14:52:45.254] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=680.039 MB, proc_mem_usage=307.699 MB
-[2026-12-12 14:52:46.261] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=680.906 MB, proc_mem_usage=307.703 MB
-[2026-12-12 14:52:47.077] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=64.02960537895589%) to DSInitializing(msg=, progress=69.0333075181%)
-[2026-12-12 14:52:47.273] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=681.355 MB, proc_mem_usage=308.195 MB
-[2026-12-12 14:52:48.281] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=681.238 MB, proc_mem_usage=308.199 MB
-[2026-12-12 14:52:49.290] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=681.246 MB, proc_mem_usage=308.203 MB
-[2026-12-12 14:52:50.298] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=681.320 MB, proc_mem_usage=308.211 MB
-[2026-12-12 14:52:51.305] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=681.562 MB, proc_mem_usage=308.215 MB
-[2026-12-12 14:52:52.314] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=681.219 MB, proc_mem_usage=307.891 MB
-[2026-12-12 14:52:53.322] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=681.555 MB, proc_mem_usage=307.898 MB
-[2026-12-12 14:52:54.284] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=69.0333075181%) to DSInitializing(msg=, progress=74.03700965724411%)
-[2026-12-12 14:52:54.331] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=683.684 MB, proc_mem_usage=307.902 MB
-[2026-12-12 14:52:55.343] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=685.609 MB, proc_mem_usage=306.277 MB
-[2026-12-12 14:52:56.351] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=685.621 MB, proc_mem_usage=306.281 MB
-[2026-12-12 14:52:57.359] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=686.816 MB, proc_mem_usage=306.285 MB
-[2026-12-12 14:52:58.368] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=686.703 MB, proc_mem_usage=306.285 MB
-[2026-12-12 14:52:59.376] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=686.715 MB, proc_mem_usage=305.961 MB
-[2026-12-12 14:53:00.385] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=691.270 MB, proc_mem_usage=301.707 MB
-[2026-12-12 14:53:01.392] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=690.227 MB, proc_mem_usage=301.711 MB
-[2026-12-12 14:53:01.488] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=74.03700965724411%) to DSInitializing(msg=, progress=79.04071179638821%)
-[2026-12-12 14:53:02.400] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=699.867 MB, proc_mem_usage=293.289 MB
-[2026-12-12 14:53:03.408] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=699.719 MB, proc_mem_usage=293.293 MB
-[2026-12-12 14:53:04.417] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=699.453 MB, proc_mem_usage=293.297 MB
-[2026-12-12 14:53:05.425] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=702.562 MB, proc_mem_usage=293.301 MB
-[2026-12-12 14:53:06.434] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=702.949 MB, proc_mem_usage=293.305 MB
-[2026-12-12 14:53:07.442] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=703.773 MB, proc_mem_usage=292.980 MB
-[2026-12-12 14:53:08.451] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=703.586 MB, proc_mem_usage=292.984 MB
-[2026-12-12 14:53:08.691] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=79.04071179638821%) to DSInitializing(msg=, progress=84.04441393553232%)
-[2026-12-12 14:53:09.460] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=708.648 MB, proc_mem_usage=290.238 MB
-[2026-12-12 14:53:10.470] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=714.746 MB, proc_mem_usage=290.242 MB
-[2026-12-12 14:53:11.477] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=714.684 MB, proc_mem_usage=290.246 MB
-[2026-12-12 14:53:12.486] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=714.688 MB, proc_mem_usage=290.250 MB
-[2026-12-12 14:53:13.495] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=714.707 MB, proc_mem_usage=290.258 MB
-[2026-12-12 14:53:14.501] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=715.004 MB, proc_mem_usage=289.941 MB
-[2026-12-12 14:53:15.510] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=715.160 MB, proc_mem_usage=289.945 MB
-[2026-12-12 14:53:15.894] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=84.04441393553232%) to DSInitializing(msg=, progress=89.04811607467643%)
-[2026-12-12 14:53:16.519] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=715.438 MB, proc_mem_usage=290.398 MB
-[2026-12-12 14:53:17.527] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=715.223 MB, proc_mem_usage=290.402 MB
-[2026-12-12 14:53:18.542] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=719.074 MB, proc_mem_usage=290.531 MB
-[2026-12-12 14:53:19.554] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=718.281 MB, proc_mem_usage=291.094 MB
-[2026-12-12 14:53:20.566] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=718.395 MB, proc_mem_usage=290.902 MB
-[2026-12-12 14:53:21.570] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=718.918 MB, proc_mem_usage=290.578 MB
-[2026-12-12 14:53:22.571] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=721.223 MB, proc_mem_usage=290.582 MB
-[2026-12-12 14:53:23.049] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=89.04811607467643%) to DSInitializing(msg=, progress=94.05181821382054%)
-[2026-12-12 14:53:23.578] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=718.844 MB, proc_mem_usage=290.965 MB
-[2026-12-12 14:53:24.579] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=722.324 MB, proc_mem_usage=290.500 MB
-[2026-12-12 14:53:25.601] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=723.418 MB, proc_mem_usage=290.512 MB
-[2026-12-12 14:53:26.604] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=720.102 MB, proc_mem_usage=290.793 MB
-[2026-12-12 14:53:27.608] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=720.973 MB, proc_mem_usage=290.801 MB
-[2026-12-12 14:53:28.614] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=727.344 MB, proc_mem_usage=290.477 MB
-[2026-12-12 14:53:29.625] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=728.785 MB, proc_mem_usage=290.480 MB
-[2026-12-12 14:53:30.636] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=726.312 MB, proc_mem_usage=290.484 MB
-[2026-12-12 14:53:30.667] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=94.05181821382054%) to DSInitializing(msg=, progress=99.05552035296465%)
-[2026-12-12 14:53:31.647] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=726.312 MB, proc_mem_usage=291.363 MB
-[2026-12-12 14:53:31.991] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=99.05552035296465%) to DSInitializing(msg=, progress=100%)
-[2026-12-12 14:53:31.991] [main] [info] [LogicAnalyzerDevice.cpp:1264] Bitstream download took 90.794384 seconds, over 5498 sections.
-[2026-12-12 14:53:32.409] [usb] [error] [DevicesManager.cpp:595] Error during device initialization: WinUsb_WritePipe failed; FpgaDeviceFeatures::WriteRegisters, Error(50) :
+[2026-12-12 15:04:36.276] [main] [info] [saleae_log.cpp:354] Logfile path set to: C:\Users\adam\AppData\Roaming\Logic\logs\2026-12-12_15-04-31_9f717bec-d594-4f87-854a-95e2ac66d38c\graphio.log
+[2026-12-12 15:04:36.276] [main] [critical] [saleae_log.cpp:357] Global logging level is set to: info
+[2026-12-12 15:04:37.764] [main] [info] [graph_server.cpp:832] Creating session -2
+[2026-12-12 15:04:37.829] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: -2
+[2026-12-12 15:04:37.829] [main] [info] [graph_server.cpp:915] DeleteGraph( -2 )
+[2026-12-12 15:04:38.185] [main] [info] [graph_server.cpp:832] Creating session -1
+[2026-12-12 15:04:38.373] [usb] [info] [DevicesManager.cpp:198] Resetting DevicesManager
+[2026-12-12 15:04:38.449] [usb] [info] [base_usb_manager.cpp:33] SALEAE_IGNORE_DEVICE is set to NullOpt
+[2026-12-12 15:04:38.631] [main] [info] [WindowsUsbDevice.cpp:1120] Found current device path in USB list, name: saleae logic 8 usb logic analyzer
+[2026-12-12 15:04:38.638] [usb] [info] [WindowsUsbDevice.cpp:160] Usb Host type in use: Unknown/Other. Full name: VirtualLogic8 diagnostic Logic 8 USB controller
+[2026-12-12 15:04:38.639] [usb] [info] [WindowsUsbDevice.cpp:258] USB Speed: USB_HIGH_SPEED
+[2026-12-12 15:04:38.640] [usb] [info] [usb_device_utils.cpp:214] IsFirmwareDownloaded
+[2026-12-12 15:04:38.640] [usb] [info] [usb_device_utils.cpp:219] 4 endpoints
+[2026-12-12 15:04:38.670] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=695.773 MB, proc_mem_usage=325.316 MB
+[2026-12-12 15:04:38.793] [device] [info] [LogicGraduateDevice.cpp:59] Logic 8 Device ID: 0x21384349474f4c56
+[2026-12-12 15:04:38.827] [device] [info] [LogicGraduateDevice.cpp:78] Hardware revision: 0.0.0
+[2026-12-12 15:04:38.889] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=0%) to DSInitializing(msg=, progress=39.011094683235356%)
+[2026-12-12 15:04:39.681] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=672.191 MB, proc_mem_usage=327.801 MB
+[2026-12-12 15:04:40.703] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=655.324 MB, proc_mem_usage=327.953 MB
+[2026-12-12 15:04:41.724] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=650.492 MB, proc_mem_usage=328.105 MB
+[2026-12-12 15:04:42.736] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=638.586 MB, proc_mem_usage=328.215 MB
+[2026-12-12 15:04:43.748] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=626.984 MB, proc_mem_usage=324.375 MB
+[2026-12-12 15:04:44.774] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=630.684 MB, proc_mem_usage=321.410 MB
+[2026-12-12 15:04:45.775] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=624.426 MB, proc_mem_usage=321.453 MB
+[2026-12-12 15:04:46.776] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=626.023 MB, proc_mem_usage=321.539 MB
+[2026-12-12 15:04:47.817] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=617.965 MB, proc_mem_usage=330.043 MB
+[2026-12-12 15:04:48.374] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=39.011094683235356%) to DSInitializing(msg=, progress=44.014796822379466%)
+[2026-12-12 15:04:48.825] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=621.355 MB, proc_mem_usage=323.105 MB
+[2026-12-12 15:04:49.871] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=622.418 MB, proc_mem_usage=323.043 MB
+[2026-12-12 15:04:50.883] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=615.035 MB, proc_mem_usage=323.109 MB
+[2026-12-12 15:04:51.891] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=610.227 MB, proc_mem_usage=323.113 MB
+[2026-12-12 15:04:52.893] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=608.672 MB, proc_mem_usage=323.117 MB
+[2026-12-12 15:04:53.894] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=609.031 MB, proc_mem_usage=322.793 MB
+[2026-12-12 15:04:54.910] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=608.480 MB, proc_mem_usage=322.855 MB
+[2026-12-12 15:04:55.913] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=610.461 MB, proc_mem_usage=317.926 MB
+[2026-12-12 15:04:56.918] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=617.422 MB, proc_mem_usage=318.184 MB
+[2026-12-12 15:04:57.933] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=612.512 MB, proc_mem_usage=318.273 MB
+[2026-12-12 15:04:58.938] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=668.945 MB, proc_mem_usage=318.441 MB
+[2026-12-12 15:04:59.081] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=44.014796822379466%) to DSInitializing(msg=, progress=49.01849896152357%)
+[2026-12-12 15:04:59.947] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=669.773 MB, proc_mem_usage=318.844 MB
+[2026-12-12 15:05:00.956] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=670.137 MB, proc_mem_usage=318.848 MB
+[2026-12-12 15:05:01.964] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=672.973 MB, proc_mem_usage=319.090 MB
+[2026-12-12 15:05:02.971] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=684.543 MB, proc_mem_usage=310.062 MB
+[2026-12-12 15:05:03.979] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=685.164 MB, proc_mem_usage=310.066 MB
+[2026-12-12 15:05:04.987] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=685.258 MB, proc_mem_usage=309.840 MB
+[2026-12-12 15:05:05.995] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=685.863 MB, proc_mem_usage=309.844 MB
+[2026-12-12 15:05:06.315] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=49.01849896152357%) to DSInitializing(msg=, progress=54.02220110066768%)
+[2026-12-12 15:05:07.003] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=693.070 MB, proc_mem_usage=310.219 MB
+[2026-12-12 15:05:08.009] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=715.434 MB, proc_mem_usage=310.223 MB
+[2026-12-12 15:05:09.016] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=720.254 MB, proc_mem_usage=310.227 MB
+[2026-12-12 15:05:10.024] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=722.637 MB, proc_mem_usage=310.230 MB
+[2026-12-12 15:05:11.039] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=716.332 MB, proc_mem_usage=310.234 MB
+[2026-12-12 15:05:12.040] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=716.941 MB, proc_mem_usage=309.223 MB
+[2026-12-12 15:05:13.048] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=718.594 MB, proc_mem_usage=309.227 MB
+[2026-12-12 15:05:13.529] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=54.02220110066768%) to DSInitializing(msg=, progress=59.02590323981178%)
+[2026-12-12 15:05:14.062] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=719.297 MB, proc_mem_usage=309.652 MB
+[2026-12-12 15:05:15.070] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=722.594 MB, proc_mem_usage=309.660 MB
+[2026-12-12 15:05:16.078] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=722.688 MB, proc_mem_usage=309.664 MB
+[2026-12-12 15:05:17.087] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=722.828 MB, proc_mem_usage=309.668 MB
+[2026-12-12 15:05:18.097] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=723.074 MB, proc_mem_usage=309.668 MB
+[2026-12-12 15:05:19.105] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=723.062 MB, proc_mem_usage=309.344 MB
+[2026-12-12 15:05:20.113] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=723.457 MB, proc_mem_usage=309.348 MB
+[2026-12-12 15:05:20.737] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=59.02590323981178%) to DSInitializing(msg=, progress=64.02960537895589%)
+[2026-12-12 15:05:21.121] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=723.422 MB, proc_mem_usage=309.902 MB
+[2026-12-12 15:05:22.130] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=723.840 MB, proc_mem_usage=309.859 MB
+[2026-12-12 15:05:23.138] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=723.566 MB, proc_mem_usage=309.863 MB
+[2026-12-12 15:05:24.146] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=723.680 MB, proc_mem_usage=309.867 MB
+[2026-12-12 15:05:25.154] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=723.742 MB, proc_mem_usage=309.871 MB
+[2026-12-12 15:05:26.163] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=724.289 MB, proc_mem_usage=309.551 MB
+[2026-12-12 15:05:27.170] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=724.008 MB, proc_mem_usage=309.555 MB
+[2026-12-12 15:05:27.938] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=64.02960537895589%) to DSInitializing(msg=, progress=69.0333075181%)
+[2026-12-12 15:05:28.181] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=724.750 MB, proc_mem_usage=309.977 MB
+[2026-12-12 15:05:29.189] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=725.055 MB, proc_mem_usage=309.980 MB
+[2026-12-12 15:05:30.197] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=727.273 MB, proc_mem_usage=309.984 MB
+[2026-12-12 15:05:31.206] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=726.211 MB, proc_mem_usage=309.992 MB
+[2026-12-12 15:05:32.213] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=727.156 MB, proc_mem_usage=309.480 MB
+[2026-12-12 15:05:33.221] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=727.754 MB, proc_mem_usage=308.699 MB
+[2026-12-12 15:05:34.230] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=729.055 MB, proc_mem_usage=308.027 MB
+[2026-12-12 15:05:35.158] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=69.0333075181%) to DSInitializing(msg=, progress=74.03700965724411%)
+[2026-12-12 15:05:35.234] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=740.227 MB, proc_mem_usage=299.883 MB
+[2026-12-12 15:05:36.249] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=734.805 MB, proc_mem_usage=299.887 MB
+[2026-12-12 15:05:37.257] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=731.945 MB, proc_mem_usage=299.891 MB
+[2026-12-12 15:05:38.266] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=736.203 MB, proc_mem_usage=295.637 MB
+[2026-12-12 15:05:39.271] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=736.242 MB, proc_mem_usage=295.641 MB
+[2026-12-12 15:05:40.275] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=743.137 MB, proc_mem_usage=295.312 MB
+[2026-12-12 15:05:41.284] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=742.879 MB, proc_mem_usage=295.316 MB
+[2026-12-12 15:05:42.291] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=744.496 MB, proc_mem_usage=295.320 MB
+[2026-12-12 15:05:42.355] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=74.03700965724411%) to DSInitializing(msg=, progress=79.04071179638821%)
+[2026-12-12 15:05:43.291] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=747.254 MB, proc_mem_usage=293.918 MB
+[2026-12-12 15:05:44.301] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=747.438 MB, proc_mem_usage=293.922 MB
+[2026-12-12 15:05:45.308] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=746.289 MB, proc_mem_usage=293.926 MB
+[2026-12-12 15:05:46.323] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=746.406 MB, proc_mem_usage=293.930 MB
+[2026-12-12 15:05:47.325] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=746.578 MB, proc_mem_usage=293.938 MB
+[2026-12-12 15:05:48.332] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=747.125 MB, proc_mem_usage=293.613 MB
+[2026-12-12 15:05:49.340] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=746.789 MB, proc_mem_usage=293.617 MB
+[2026-12-12 15:05:49.565] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=79.04071179638821%) to DSInitializing(msg=, progress=84.04441393553232%)
+[2026-12-12 15:05:50.351] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=746.699 MB, proc_mem_usage=294.965 MB
+[2026-12-12 15:05:51.359] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=746.844 MB, proc_mem_usage=294.973 MB
+[2026-12-12 15:05:52.365] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=747.891 MB, proc_mem_usage=294.977 MB
+[2026-12-12 15:05:53.372] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=747.742 MB, proc_mem_usage=294.980 MB
+[2026-12-12 15:05:54.381] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=748.184 MB, proc_mem_usage=294.965 MB
+[2026-12-12 15:05:55.388] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=748.199 MB, proc_mem_usage=294.641 MB
+[2026-12-12 15:05:56.398] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=748.266 MB, proc_mem_usage=294.645 MB
+[2026-12-12 15:05:56.765] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=84.04441393553232%) to DSInitializing(msg=, progress=89.04811607467643%)
+[2026-12-12 15:05:57.410] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=748.539 MB, proc_mem_usage=295.113 MB
+[2026-12-12 15:05:58.419] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=748.289 MB, proc_mem_usage=295.117 MB
+[2026-12-12 15:05:59.427] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=750.301 MB, proc_mem_usage=295.121 MB
+[2026-12-12 15:06:00.436] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=749.547 MB, proc_mem_usage=295.125 MB
+[2026-12-12 15:06:01.443] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=750.934 MB, proc_mem_usage=295.129 MB
+[2026-12-12 15:06:02.449] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=752.316 MB, proc_mem_usage=294.805 MB
+[2026-12-12 15:06:03.457] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=750.320 MB, proc_mem_usage=294.805 MB
+[2026-12-12 15:06:03.937] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=89.04811607467643%) to DSInitializing(msg=, progress=94.05181821382054%)
+[2026-12-12 15:06:04.469] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=750.090 MB, proc_mem_usage=295.285 MB
+[2026-12-12 15:06:05.477] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=749.625 MB, proc_mem_usage=295.297 MB
+[2026-12-12 15:06:06.484] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=757.520 MB, proc_mem_usage=295.301 MB
+[2026-12-12 15:06:07.492] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=755.773 MB, proc_mem_usage=295.305 MB
+[2026-12-12 15:06:08.500] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=756.039 MB, proc_mem_usage=295.309 MB
+[2026-12-12 15:06:09.507] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=756.152 MB, proc_mem_usage=294.984 MB
+[2026-12-12 15:06:10.515] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=756.633 MB, proc_mem_usage=294.988 MB
+[2026-12-12 15:06:11.139] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=94.05181821382054%) to DSInitializing(msg=, progress=99.05552035296465%)
+[2026-12-12 15:06:11.528] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=758.047 MB, proc_mem_usage=294.156 MB
+[2026-12-12 15:06:12.504] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=99.05552035296465%) to DSInitializing(msg=, progress=100%)
+[2026-12-12 15:06:12.504] [main] [info] [LogicAnalyzerDevice.cpp:1264] Bitstream download took 93.677245 seconds, over 5498 sections.
+[2026-12-12 15:06:12.542] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=757.863 MB, proc_mem_usage=294.344 MB
+[2026-12-12 15:06:12.947] [usb] [error] [DevicesManager.cpp:595] Error during device initialization: WinUsb_WritePipe failed; FpgaDeviceFeatures::WriteRegisters, Error(50) :
 Stack trace (most recent call first):
 #0  0x00000001814f9ab0 in PyInit_analog_span_adc
 #1  0x00000001811ff53d in PyInit_analog_span_adc
 #2  0x00000001812257a9 in PyInit_analog_span_adc
 #3  0x0000000180603b38 in SimulationChannelDescriptorGroup::operator=
 #4  0x0000000180603445 in SimulationChannelDescriptorGroup::operator=
-#5  0x00000001805ee6d2 in SimulationChannelDescriptorGroup::operator=
+#5  0x00000001805ee6e7 in SimulationChannelDescriptorGroup::operator=
 #6  0x00000001805e1161 in SimulationChannelDescriptorGroup::operator=
 #7  0x0000000180654c17 in SimulationChannelDescriptorGroup::operator=
 #8  0x0000000180591bb2 in SetLogFileName
 #9  0x000000018059246a in SetLogFileName
-#10 0x
+#10 0x000000018058c311 in SetLogFileName
+#11 0x00007ffb9656cd2f in wcsrchr
+#12 0x00007ffb9758cd86 in BaseThreadInitThunk
+#13 0x00007ffb993ecaeb in RtlUserThreadStart
+[2026-12-12 15:06:12.952] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0xF4243) from DSInitializing(msg=, progress=0%) to DSReady()
+[2026-12-12 15:06:12.954] [device] [info] [GenericDevice.cpp:67] Updating device state (LogicPro8/0xF4244) from DSInitializing(msg=, progress=0%) to DSReady()
+[2026-12-12 15:06:12.955] [device] [info] [GenericDevice.cpp:67] Updating device state (LogicPro16/0xF4241) from DSInitializing(msg=, progress=0%) to DSReady()
+[2026-12-12 15:06:13.548] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=694.824 MB, proc_mem_usage=375.395 MB
+[2026-12-12 15:06:14.560] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=690.461 MB, proc_mem_usage=375.512 MB
+[2026-12-12 15:06:15.568] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=689.840 MB, proc_mem_usage=375.656 MB
+[2026-12-12 15:06:16.577] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=690.219 MB, proc_mem_usage=375.656 MB
+[2026-12-12 15:06:17.585] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=690.289 MB, proc_mem_usage=375.656 MB
+[2026-12-12 15:06:18.593] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=690.430 MB, proc_mem_usage=369.375 MB
+[2026-12-12 15:06:19.602] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=696.590 MB, proc_mem_usage=369.383 MB
+[2026-12-12 15:06:20.610] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=696.445 MB, proc_mem_usage=369.383 MB
+[2026-12-12 15:06:21.618] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=696.465 MB, proc_mem_usage=369.383 MB
+[2026-12-12 15:06:22.626] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=696.711 MB, proc_mem_usage=369.383 MB
+[2026-12-12 15:06:23.634] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=696.594 MB, proc_mem_usage=369.383 MB
+[2026-12-12 15:06:24.642] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=696.629 MB, proc_mem_usage=369.383 MB
+[2026-12-12 15:06:25.650] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=696.652 MB, proc_mem_usage=369.383 MB
+[2026-12-12 15:06:26.658] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=696.758 MB, proc_mem_usage=369.383 MB
+[2026-12-12 15:06:27.666] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=698.594 MB, proc_mem_usage=369.383 MB
+[2026-12-12 15:06:28.674] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=698.406 MB, proc_mem_usage=369.387 MB
+[2026-12-12 15:06:29.682] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=698.430 MB, proc_mem_usage=369.387 MB
+[2026-12-12 15:06:30.690] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=698.465 MB, proc_mem_usage=369.387 MB
+[2026-12-12 15:06:31.697] [monitor
