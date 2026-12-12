@@ -1,41 +1,41 @@
 VirtualLogic8: physical Combo8 configured
-VirtualLogic8: alpha 0.20 experimental_capture=1 clock_base=200000000 event_driven=1 max_physical_bps=160000000 fx2_no_ack=1
+VirtualLogic8: alpha 0.21 experimental_capture=1 clock_base=200000000 event_driven=1 max_physical_bps=160000000 fx2_no_ack=1
 VirtualLogic8: EP0 #1 type=80 req=00 value=0000 index=0000 len=2
 VirtualLogic8: EP0 complete status=00000000 bytes=2
-VirtualLogic8: EP01 OUT len=5 data[5]=77 F5 74 D2 A5 
+VirtualLogic8: EP01 OUT len=5 data[5]=71 FB C2 54 D7 
 VirtualLogic8: RESEED accepted; rolling XOR command path
 VirtualLogic8: command result=1 opcode=100 pending=0 config_bytes=0 sync=0 readback=0
-VirtualLogic8: EP01 OUT len=3 data[3]=84 42 B2 
+VirtualLogic8: EP01 OUT len=3 data[3]=82 F4 34 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=2 data[2]=7D 55 
 VirtualLogic8: command result=1 opcode=07D pending=1 config_bytes=0 sync=0 readback=0
 VirtualLogic8: EP81 IN len=512 data[0]=
-VirtualLogic8: EP81 reply bytes=1 first=67
-VirtualLogic8: EP01 OUT len=6 data[6]=55 61 94 9F 7A 6E 
+VirtualLogic8: EP81 reply bytes=1 first=08
+VirtualLogic8: EP01 OUT len=6 data[6]=43 2B 64 3F 44 24 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=5 data[5]=07 33 81 08 08 
 VirtualLogic8: command result=1 opcode=007 pending=8 config_bytes=0 sync=0 readback=0
 VirtualLogic8: EP81 IN len=512 data[0]=
-VirtualLogic8: EP81 reply bytes=8 first=4C
-VirtualLogic8: EP01 OUT len=6 data[6]=83 9E 41 55 84 91 
+VirtualLogic8: EP81 reply bytes=8 first=B3
+VirtualLogic8: EP01 OUT len=6 data[6]=80 26 2F F0 AF 29 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=5 data[5]=07 33 81 08 08 
 VirtualLogic8: command result=1 opcode=007 pending=8 config_bytes=0 sync=0 readback=0
 VirtualLogic8: EP81 IN len=512 data[0]=
-VirtualLogic8: EP81 reply bytes=8 first=D7
-VirtualLogic8: EP01 OUT len=6 data[6]=D0 0A DA 60 F7 05 
+VirtualLogic8: EP81 reply bytes=8 first=B5
+VirtualLogic8: EP01 OUT len=6 data[6]=83 EC 56 02 84 E3 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=5 data[5]=07 33 81 08 08 
 VirtualLogic8: command result=1 opcode=007 pending=8 config_bytes=0 sync=0 readback=0
 VirtualLogic8: EP81 IN len=512 data[0]=
-VirtualLogic8: EP81 reply bytes=8 first=DA
-VirtualLogic8: EP01 OUT len=6 data[6]=47 B6 0B CA 40 B7 
+VirtualLogic8: EP81 reply bytes=8 first=12
+VirtualLogic8: EP01 OUT len=6 data[6]=90 CD 25 D5 9F CC 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=5 data[5]=07 33 81 20 06 
 VirtualLogic8: command result=1 opcode=007 pending=6 config_bytes=0 sync=0 readback=0
 VirtualLogic8: EP81 IN len=512 data[0]=
 VirtualLogic8: EP81 reply bytes=6 first=82
-VirtualLogic8: EP01 OUT len=2 data[2]=42 CD 
+VirtualLogic8: EP01 OUT len=2 data[2]=C0 F5 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=1 data[1]=7E 
 VirtualLogic8: command result=1 opcode=07E pending=0 config_bytes=0 sync=0 readback=0
@@ -48,165 +48,176 @@ VirtualLogic8: command result=1 opcode=07F pending=0 config_bytes=126976 sync=1 
 VirtualLogic8: command result=1 opcode=07F pending=0 config_bytes=190464 sync=1 readback=0
 VirtualLogic8: command result=1 opcode=07F pending=0 config_bytes=253952 sync=1 readback=0
 VirtualLogic8: command result=1 opcode=07F pending=0 config_bytes=317440 sync=1 readback=0
-VirtualLogic8: EP01 OUT len=5 data[5]=D1 FA E8 6B DB 
-VirtualLogic8: FPGA upload ended bytes=340884 chunks=5499 elapsed_ms=2626 next=080 result=1
+VirtualLogic8: EP01 OUT len=5 data[5]=15 93 42 3F 37 
+VirtualLogic8: FPGA upload ended bytes=340884 chunks=5499 elapsed_ms=2692 next=080 result=1
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 7F AA 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=0
-VirtualLogic8: EP01 OUT len=5 data[5]=52 E2 66 FE 70 
+VirtualLogic8: EP01 OUT len=5 data[5]=C1 97 AD 3F E3 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 7F AA 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=0
-VirtualLogic8: EP01 OUT len=4 data[4]=C1 AA 9D 12 
+VirtualLogic8: EP01 OUT len=4 data[4]=05 98 87 3D 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=3 data[3]=81 01 7F 
 VirtualLogic8: command result=1 opcode=081 pending=1 config_bytes=340884 sync=1 readback=1
 VirtualLogic8: EP81 IN len=512 data[0]=
-VirtualLogic8: EP81 reply bytes=1 first=E8
-VirtualLogic8: EP01 OUT len=5 data[5]=04 42 71 A5 04 
+VirtualLogic8: EP81 reply bytes=1 first=EF
+VirtualLogic8: EP01 OUT len=5 data[5]=C2 17 B4 54 CA 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 00 80 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=9 data[9]=53 46 B4 CD DE C2 B7 CB FB 
+VirtualLogic8: EP01 OUT len=9 data[9]=51 95 7F 34 DC 11 7C 32 F9 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=8 data[8]=80 03 03 25 04 00 05 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=9 data[9]=C5 C4 0C 60 28 40 0F 66 6D 
+VirtualLogic8: EP01 OUT len=9 data[9]=53 DB CF BA 96 5F CC BC D3 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=8 data[8]=80 03 03 45 04 00 05 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=9 data[9]=C5 D5 05 3F 74 51 53 39 60 
+VirtualLogic8: EP01 OUT len=9 data[9]=02 14 2D 90 9B 90 7B 96 8F 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=8 data[8]=80 03 03 11 04 55 05 05 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=9 data[9]=85 A6 8D DA 1F 22 E8 DC 0B 
+VirtualLogic8: EP01 OUT len=9 data[9]=14 50 B6 21 86 D4 D3 27 92 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=8 data[8]=80 03 03 12 04 66 05 06 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=9 data[9]=96 BE 0D A3 14 3A 1F A5 2F 
+VirtualLogic8: EP01 OUT len=9 data[9]=56 68 6E 00 D4 EC 7C 06 EF 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=8 data[8]=80 03 03 2A 04 11 05 11 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=9 data[9]=14 67 54 8B 9F E3 46 8D A5 
+VirtualLogic8: EP01 OUT len=9 data[9]=43 93 5C 5B C8 17 4E 5D F2 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=8 data[8]=80 03 03 2B 04 11 05 11 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=9 data[9]=96 36 D4 03 58 B2 D3 05 1E 
+VirtualLogic8: EP01 OUT len=9 data[9]=56 93 C6 7B 98 17 C1 7D DE 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=8 data[8]=80 03 03 46 04 04 05 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=9 data[9]=41 B9 A1 BB B9 3D A2 BD E9 
+VirtualLogic8: EP01 OUT len=9 data[9]=44 37 11 CB BC B3 12 CD EC 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=8 data[8]=80 03 03 50 04 00 05 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=9 data[9]=07 53 35 D3 F2 D7 16 D5 A7 
+VirtualLogic8: EP01 OUT len=9 data[9]=46 A5 D0 15 B3 21 F3 13 E6 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=8 data[8]=80 03 03 55 04 20 05 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=9 data[9]=92 F4 F9 C7 44 70 F8 C1 12 
+VirtualLogic8: EP01 OUT len=9 data[9]=C2 F8 07 BA 1C 7C 06 BC 4A 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=8 data[8]=80 03 03 56 04 02 05 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=45 F6 AC 86 F3 
+VirtualLogic8: EP01 OUT len=5 data[5]=06 8A 47 D2 B8 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 00 1E 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=80 BD 14 B7 1C 
+VirtualLogic8: EP01 OUT len=5 data[5]=53 A5 AF E7 E7 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 00 1C 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=C2 21 89 47 5A 
+VirtualLogic8: EP01 OUT len=5 data[5]=86 52 20 9A 36 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 00 18 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=15 39 5B 66 BD 
+VirtualLogic8: EP01 OUT len=5 data[5]=06 B6 3B B0 86 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 00 08 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=07 B3 C0 5C 8F 
+VirtualLogic8: EP01 OUT len=5 data[5]=93 D8 4F 12 1B 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 00 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=55 6C D0 1F FD 
+VirtualLogic8: EP01 OUT len=5 data[5]=92 15 6A AE 32 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 00 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=C1 58 E3 95 29 
+VirtualLogic8: EP01 OUT len=5 data[5]=56 0F AD E6 9E 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 00 40 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=6 data[6]=01 84 B7 DF 1E 93 
+VirtualLogic8: EP01 OUT len=6 data[6]=16 2C 58 C1 29 3B 
 VirtualLogic8: EEPROM virtual analog calibration placeholder; no analog capture
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=5 data[5]=07 33 81 10 10 
 VirtualLogic8: command result=1 opcode=007 pending=16 config_bytes=340884 sync=1 readback=1
 VirtualLogic8: EP81 IN len=512 data[0]=
-VirtualLogic8: EP81 reply bytes=16 first=41
-VirtualLogic8: EP01 OUT len=5 data[5]=01 A1 53 0F A1 
+VirtualLogic8: EP81 reply bytes=16 first=9E
+VirtualLogic8: EP01 OUT len=5 data[5]=14 B8 A4 42 9C 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 17 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=01 D6 50 E6 89 
+VirtualLogic8: EP01 OUT len=5 data[5]=C4 9B 7F 7A 64 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 17 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=55 6E C4 C3 D5 
+VirtualLogic8: EP01 OUT len=5 data[5]=D6 6C B2 F6 76 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 17 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=05 23 6F B9 8D 
+VirtualLogic8: EP01 OUT len=5 data[5]=C6 60 A8 D9 6E 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 17 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=50 2A B8 CE D0 
+VirtualLogic8: EP01 OUT len=5 data[5]=52 FD DD 98 F2 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 17 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=41 74 11 D5 C9 
+VirtualLogic8: EP01 OUT len=5 data[5]=82 3C D5 AF 02 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 17 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=96 3E F7 B8 3E 
+VirtualLogic8: EP01 OUT len=5 data[5]=95 48 DD 47 15 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 17 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=02 BD DC E8 8A 
+VirtualLogic8: EP01 OUT len=5 data[5]=02 76 14 02 AA 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 17 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=57 E8 7F C8 D7 
+VirtualLogic8: EP01 OUT len=5 data[5]=C6 39 8C 40 46 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 17 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=D5 E2 A8 CE 5D 
+VirtualLogic8: EP01 OUT len=5 data[5]=52 D0 A9 64 DA 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 17 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=44 37 30 FB CC 
+VirtualLogic8: EP01 OUT len=5 data[5]=41 5D BF 15 C9 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 17 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=42 A2 35 41 EA 
+VirtualLogic8: EP01 OUT len=5 data[5]=52 D8 03 6E DA 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 17 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=12 55 F3 E6 92 
+VirtualLogic8: EP01 OUT len=5 data[5]=46 7A 81 C0 CE 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 17 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=12 03 74 3B BA 
+VirtualLogic8: EP01 OUT len=5 data[5]=94 D5 A5 1E 34 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 17 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=53 8E 8D 3E D3 
+VirtualLogic8: EP01 OUT len=5 data[5]=D2 52 5D 14 52 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 17 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=5 data[5]=54 7B A4 02 FC 
+VirtualLogic8: EP01 OUT len=5 data[5]=57 96 97 77 F7 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 17 00 
 VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
-VirtualLogic8: EP01 OUT len=4 data[4]=83 95 FD 93 
+VirtualLogic8: EP01 OUT len=4 data[4]=D6 9A FE 81 
+VirtualLogic8: virtual idle ADC status 19=00 (experimental compatibility only)
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=3 data[3]=81 01 19 
-VirtualLogic8: command result=0 opcode=081 pending=0 config_bytes=340884 sync=1 readback=1
+VirtualLogic8: command result=1 opcode=081 pending=1 config_bytes=340884 sync=1 readback=1
+VirtualLogic8: EP81 IN len=512 data[0]=
+VirtualLogic8: EP81 reply bytes=1 first=2C
+VirtualLogic8: EP01 OUT len=10 data[10]=D2 14 89 48 43 6F 77 F0 8E 6F 
+VirtualLogic8: decoded command follows (EP01 plain)
+VirtualLogic8: EP01 OUT len=9 data[9]=7B 01 B8 C2 00 FF 00 0F 00 
+VirtualLogic8: command result=0 opcode=07B pending=0 config_bytes=340884 sync=1 readback=1
+[0004:27f8]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
+VirtualLogic8: EP01 OUT len=2 data[2]=02 FF 
+VirtualLogic8: command result=0 opcode=100 pending=0 config_bytes=340884 sync=1 readback=1
+[0004:292c]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)

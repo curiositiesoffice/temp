@@ -1,27 +1,94 @@
-[2026-12-12 16:31:07.643] [main] [info] [saleae_log.cpp:354] Logfile path set to: C:\Users\adam\AppData\Roaming\Logic\logs\2026-12-12_16-31-03_bdce4f50-8a74-4e89-8e3c-41e44e16d7dc\graphio.log
-[2026-12-12 16:31:07.643] [main] [critical] [saleae_log.cpp:357] Global logging level is set to: info
-[2026-12-12 16:31:09.072] [main] [info] [graph_server.cpp:832] Creating session -2
-[2026-12-12 16:31:09.146] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: -2
-[2026-12-12 16:31:09.146] [main] [info] [graph_server.cpp:915] DeleteGraph( -2 )
-[2026-12-12 16:31:09.483] [main] [info] [graph_server.cpp:832] Creating session -1
-[2026-12-12 16:31:09.845] [usb] [info] [DevicesManager.cpp:198] Resetting DevicesManager
-[2026-12-12 16:31:09.967] [usb] [info] [base_usb_manager.cpp:33] SALEAE_IGNORE_DEVICE is set to NullOpt
-[2026-12-12 16:31:10.044] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=798.270 MB, proc_mem_usage=323.980 MB
-[2026-12-12 16:31:10.214] [main] [info] [WindowsUsbDevice.cpp:1120] Found current device path in USB list, name: saleae logic 8 usb logic analyzer
-[2026-12-12 16:31:10.219] [usb] [info] [WindowsUsbDevice.cpp:160] Usb Host type in use: Unknown/Other. Full name: VirtualLogic8 diagnostic Logic 8 USB controller
-[2026-12-12 16:31:10.220] [usb] [info] [WindowsUsbDevice.cpp:258] USB Speed: USB_HIGH_SPEED
-[2026-12-12 16:31:10.220] [usb] [info] [usb_device_utils.cpp:214] IsFirmwareDownloaded
-[2026-12-12 16:31:10.220] [usb] [info] [usb_device_utils.cpp:219] 4 endpoints
-[2026-12-12 16:31:10.313] [device] [info] [LogicGraduateDevice.cpp:59] Logic 8 Device ID: 0x21384349474f4c56
-[2026-12-12 16:31:10.338] [device] [info] [LogicGraduateDevice.cpp:78] Hardware revision: 0.0.0
-[2026-12-12 16:31:10.338] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=0%) to DSInitializing(msg=, progress=39.011094683235356%)
-[2026-12-12 16:31:10.485] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=39.011094683235356%) to DSInitializing(msg=, progress=44.014796822379466%)
-[2026-12-12 16:31:10.690] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=44.014796822379466%) to DSInitializing(msg=, progress=49.01849896152357%)
-[2026-12-12 16:31:10.830] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=49.01849896152357%) to DSInitializing(msg=, progress=54.02220110066768%)
-[2026-12-12 16:31:10.917] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=54.02220110066768%) to DSInitializing(msg=, progress=59.02590323981178%)
-[2026-12-12 16:31:11.081] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=758.441 MB, proc_mem_usage=353.656 MB
-[2026-12-12 16:31:11.265] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=59.02590323981178%) to DSInitializing(msg=, progress=64.02960537895589%)
-[2026-12-12 16:31:11.391] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=64.02960537895589%) to DSInitializing(msg=, progress=69.0333075181%)
-[2026-12-12 16:31:11.477] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=69.0333075181%) to DSInitializing(msg=, progress=74.03700965724411%)
-[2026-12-12 16:31:11.573] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=74.03700965724411%) to DSInitializing(msg=, progress=79.04071179638821%)
-[2026-12-12 16:31:11.700] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=79.04071179
+[2026-12-12 16:41:45.284] [main] [info] [saleae_log.cpp:354] Logfile path set to: C:\Users\adam\AppData\Roaming\Logic\logs\2026-12-12_16-41-40_c5b23576-2b12-4112-a485-79bbe4b75043\graphio.log
+[2026-12-12 16:41:45.284] [main] [critical] [saleae_log.cpp:357] Global logging level is set to: info
+[2026-12-12 16:41:46.633] [main] [info] [graph_server.cpp:832] Creating session -2
+[2026-12-12 16:41:46.719] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: -2
+[2026-12-12 16:41:46.719] [main] [info] [graph_server.cpp:915] DeleteGraph( -2 )
+[2026-12-12 16:41:46.979] [main] [info] [graph_server.cpp:832] Creating session -1
+[2026-12-12 16:41:47.062] [usb] [info] [DevicesManager.cpp:198] Resetting DevicesManager
+[2026-12-12 16:41:47.215] [usb] [info] [base_usb_manager.cpp:33] SALEAE_IGNORE_DEVICE is set to NullOpt
+[2026-12-12 16:41:47.559] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=839.781 MB, proc_mem_usage=335.375 MB
+[2026-12-12 16:41:47.608] [main] [info] [WindowsUsbDevice.cpp:1120] Found current device path in USB list, name: saleae logic 8 usb logic analyzer
+[2026-12-12 16:41:47.614] [usb] [info] [WindowsUsbDevice.cpp:160] Usb Host type in use: Unknown/Other. Full name: VirtualLogic8 diagnostic Logic 8 USB controller
+[2026-12-12 16:41:47.617] [usb] [info] [WindowsUsbDevice.cpp:258] USB Speed: USB_HIGH_SPEED
+[2026-12-12 16:41:47.617] [usb] [info] [usb_device_utils.cpp:214] IsFirmwareDownloaded
+[2026-12-12 16:41:47.617] [usb] [info] [usb_device_utils.cpp:219] 4 endpoints
+[2026-12-12 16:41:47.648] [device] [info] [LogicGraduateDevice.cpp:59] Logic 8 Device ID: 0x21384349474f4c56
+[2026-12-12 16:41:47.649] [device] [info] [LogicGraduateDevice.cpp:78] Hardware revision: 0.0.0
+[2026-12-12 16:41:47.650] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=0%) to DSInitializing(msg=, progress=39.011094683235356%)
+[2026-12-12 16:41:47.908] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=39.011094683235356%) to DSInitializing(msg=, progress=44.014796822379466%)
+[2026-12-12 16:41:48.036] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=44.014796822379466%) to DSInitializing(msg=, progress=49.01849896152357%)
+[2026-12-12 16:41:48.182] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=49.01849896152357%) to DSInitializing(msg=, progress=54.02220110066768%)
+[2026-12-12 16:41:48.309] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=54.02220110066768%) to DSInitializing(msg=, progress=59.02590323981178%)
+[2026-12-12 16:41:48.580] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=59.02590323981178%) to DSInitializing(msg=, progress=64.02960537895589%)
+[2026-12-12 16:41:48.592] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=807.809 MB, proc_mem_usage=340.074 MB
+[2026-12-12 16:41:48.753] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=64.02960537895589%) to DSInitializing(msg=, progress=69.0333075181%)
+[2026-12-12 16:41:48.857] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=69.0333075181%) to DSInitializing(msg=, progress=74.03700965724411%)
+[2026-12-12 16:41:48.966] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=74.03700965724411%) to DSInitializing(msg=, progress=79.04071179638821%)
+[2026-12-12 16:41:49.158] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=79.04071179638821%) to DSInitializing(msg=, progress=84.04441393553232%)
+[2026-12-12 16:41:49.495] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=84.04441393553232%) to DSInitializing(msg=, progress=89.04811607467643%)
+[2026-12-12 16:41:49.642] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=779.559 MB, proc_mem_usage=340.531 MB
+[2026-12-12 16:41:49.976] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=89.04811607467643%) to DSInitializing(msg=, progress=94.05181821382054%)
+[2026-12-12 16:41:50.209] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=94.05181821382054%) to DSInitializing(msg=, progress=99.05552035296465%)
+[2026-12-12 16:41:50.342] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=99.05552035296465%) to DSInitializing(msg=, progress=100%)
+[2026-12-12 16:41:50.342] [main] [info] [LogicAnalyzerDevice.cpp:1264] Bitstream download took 2.692880 seconds, over 5498 sections.
+[2026-12-12 16:41:50.470] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=100%) to DSReady()
+[2026-12-12 16:41:50.557] [main] [info] [graph_server.cpp:832] Creating session 0
+[2026-12-12 16:41:50.719] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=773.137 MB, proc_mem_usage=350.254 MB
+[2026-12-12 16:41:50.864] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
+[2026-12-12 16:41:50.867] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
+[2026-12-12 16:41:50.867] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
+[2026-12-12 16:41:50.917] [main] [info] [logic_device_node.cpp:299] enable channels
+[2026-12-12 16:41:50.956] [main] [info] [logic_device_node.cpp:299] enable channels
+[2026-12-12 16:41:50.961] [main] [info] [logic_device_node.cpp:270] set sample rate: 10000000, 1250000
+[2026-12-12 16:41:51.315] [device] [error] [DevicesManager.cpp:673] device error or disconnection during device-specific construction: WinUsb_WritePipe failed; , Error(50) :
+Stack trace (most recent call first):
+#0 0x00000001814f9ab0 in PyInit_analog_span_adc
+#1 0x00000001811ff53d in PyInit_analog_span_adc
+#2 0x00000001812257a9 in PyInit_analog_span_adc
+#3 0x0000000180657764 in SimulationChannelDescriptorGroup::operator=
+#4 0x0000000180591c9b in SetLogFileName
+#5 0x000000018059246a in SetLogFileName
+#6 0x000000018058c311 in SetLogFileName
+#7 0x00007ffb9656cd2f in wcsrchr
+#8 0x00007ffb9758cd86 in BaseThreadInitThunk
+#9 0x00007ffb993ecaeb in RtlUserThreadStart
+[2026-12-12 16:41:51.317] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0xF4243) from DSInitializing(msg=, progress=0%) to DSReady()
+[2026-12-12 16:41:51.318] [device] [info] [GenericDevice.cpp:67] Updating device state (LogicPro8/0xF4244) from DSInitializing(msg=, progress=0%) to DSReady()
+[2026-12-12 16:41:51.320] [device] [info] [GenericDevice.cpp:67] Updating device state (LogicPro16/0xF4241) from DSInitializing(msg=, progress=0%) to DSReady()
+[2026-12-12 16:41:51.698] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=755.730 MB, proc_mem_usage=367.871 MB
+[2026-12-12 16:41:52.834] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=673.059 MB, proc_mem_usage=397.957 MB
+[2026-12-12 16:41:53.841] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=669.977 MB, proc_mem_usage=403.461 MB
+[2026-12-12 16:41:54.841] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=662.066 MB, proc_mem_usage=404.988 MB
+[2026-12-12 16:41:55.922] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=664.344 MB, proc_mem_usage=409.930 MB
+[2026-12-12 16:41:56.929] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=664.000 MB, proc_mem_usage=410.410 MB
+[2026-12-12 16:41:57.828] [main] [info] [logic_device_node.cpp:454] Start Capture
+[2026-12-12 16:41:57.836] [main] [info] [logic_device_processing_pipeline.cpp:146] Digital channel count: 2
+[2026-12-12 16:41:57.836] [main] [info] [logic_device_processing_pipeline.cpp:147] Analog channel count: 2
+[2026-12-12 16:41:57.857] [main] [info] [LogicGraduateDevice.cpp:239] failed to write capture parameters or send the FX3 start command. Note that the read thread has not started.
+[2026-12-12 16:41:57.858] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 16:41:57.858] [main] [info] [logic_device_processing_pipeline.cpp:368] DONE
+[2026-12-12 16:41:57.858] [main] [info] [logic_device_node.cpp:641] Done processing tasks
+[2026-12-12 16:41:58.022] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=662.941 MB, proc_mem_usage=407.539 MB
+[2026-12-12 16:41:59.002] [main] [info] [logic_device_node.cpp:576] HandleStopCapture
+[2026-12-12 16:41:59.030] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=664.312 MB, proc_mem_usage=407.863 MB
+[2026-12-12 16:41:59.382] [main] [info] [graph_server.cpp:832] Creating session 1
+[2026-12-12 16:41:59.594] [main] [info] [data_collection_manager.cpp:462] Called SetWriteAllowed( true )
+[2026-12-12 16:41:59.595] [main] [info] [logic_device_node.cpp:251] device release request
+[2026-12-12 16:41:59.595] [usb] [info] [DevicesManager.cpp:476] Releasing device handle 1000
+[2026-12-12 16:41:59.641] [main] [info] [logic_device_node.cpp:126] acquire request for device instance id DeviceInstanceId(1000)
+[2026-12-12 16:41:59.641] [usb] [info] [DevicesManager.cpp:424] Acquiring device handle 1000
+[2026-12-12 16:41:59.749] [main] [info] [logic_device_node.cpp:299] enable channels
+[2026-12-12 16:41:59.764] [main] [info] [logic_device_node.cpp:270] set sample rate: 10000000, 1250000
+[2026-12-12 16:42:00.034] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=663.387 MB, proc_mem_usage=413.270 MB
+[2026-12-12 16:42:01.044] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=661.898 MB, proc_mem_usage=413.332 MB
+[2026-12-12 16:42:01.483] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: 0
+[2026-12-12 16:42:01.483] [main] [info] [graph_server.cpp:915] DeleteGraph( 0 )
+[2026-12-12 16:42:02.047] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=654.371 MB, proc_mem_usage=420.504 MB
+[2026-12-12 16:42:03.089] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=655.871 MB, proc_mem_usage=420.992 MB
+[2026-12-12 16:42:04.166] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=654.316 MB, proc_mem_usage=420.039 MB
+[2026-12-12 16:42:05.182] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=651.938 MB, proc_mem_usage=421.797 MB
+[2026-12-12 16:42:06.184] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=654.426 MB, proc_mem_usage=423.582 MB
+[2026-12-12 16:42:07.185] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=652.566 MB, proc_mem_usage=423.738 MB
+[2026-12-12 16:42:08.224] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=653.805 MB, proc_mem_usage=424.934 MB
+[2026-12-12 16:42:09.257] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=652.059 MB, proc_mem_usage=427.969 MB
+[2026-12-12 16:42:10.323] [monitor] [critical] [gr
