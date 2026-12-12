@@ -1,37 +1,39 @@
-VirtualLogic8: EP01 OUT len=5 data[5]=B1 3B 45 72 54 
+[0004:0d08]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
+[0004:2ab8]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
+VirtualLogic8: EP01 OUT len=5 data[5]=63 C9 18 69 C2 
 VirtualLogic8: RESEED accepted; rolling XOR command path
 VirtualLogic8: command result=1 opcode=100 pending=0 config_bytes=0 sync=0 readback=0
-VirtualLogic8: EP01 OUT len=3 data[3]=42 73 12 
+VirtualLogic8: EP01 OUT len=3 data[3]=90 2E 09 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=2 data[2]=7D 55 
 VirtualLogic8: command result=1 opcode=07D pending=1 config_bytes=0 sync=0 readback=0
 VirtualLogic8: EP81 IN len=512 data[0]=
-VirtualLogic8: EP81 reply bytes=1 first=95
-VirtualLogic8: EP01 OUT len=6 data[6]=90 F2 E1 5B 97 FD 
+VirtualLogic8: EP81 reply bytes=1 first=D1
+VirtualLogic8: EP01 OUT len=6 data[6]=95 3F 8A 70 B2 30 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=5 data[5]=07 33 81 08 08 
 VirtualLogic8: command result=1 opcode=007 pending=8 config_bytes=0 sync=0 readback=0
 VirtualLogic8: EP81 IN len=512 data[0]=
-VirtualLogic8: EP81 reply bytes=8 first=C3
-VirtualLogic8: EP01 OUT len=6 data[6]=D1 22 AC E1 FE 2D 
+VirtualLogic8: EP81 reply bytes=8 first=CA
+VirtualLogic8: EP01 OUT len=6 data[6]=D4 73 C9 AC F3 7C 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=5 data[5]=07 33 81 08 08 
 VirtualLogic8: command result=1 opcode=007 pending=8 config_bytes=0 sync=0 readback=0
 VirtualLogic8: EP81 IN len=512 data[0]=
-VirtualLogic8: EP81 reply bytes=8 first=1B
-VirtualLogic8: EP01 OUT len=6 data[6]=C1 34 FB D2 CE 3B 
+VirtualLogic8: EP81 reply bytes=8 first=C2
+VirtualLogic8: EP01 OUT len=6 data[6]=07 AE D5 BC 20 A1 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=5 data[5]=07 33 81 08 08 
 VirtualLogic8: command result=1 opcode=007 pending=8 config_bytes=0 sync=0 readback=0
 VirtualLogic8: EP81 IN len=512 data[0]=
-VirtualLogic8: EP81 reply bytes=8 first=C6
-VirtualLogic8: EP01 OUT len=6 data[6]=54 BF CE 41 7B BE 
+VirtualLogic8: EP81 reply bytes=8 first=D3
+VirtualLogic8: EP01 OUT len=6 data[6]=44 75 69 98 43 74 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=5 data[5]=07 33 81 20 06 
 VirtualLogic8: command result=1 opcode=007 pending=6 config_bytes=0 sync=0 readback=0
 VirtualLogic8: EP81 IN len=512 data[0]=
-VirtualLogic8: EP81 reply bytes=6 first=83
-VirtualLogic8: EP01 OUT len=2 data[2]=D0 C1 
+VirtualLogic8: EP81 reply bytes=6 first=48
+VirtualLogic8: EP01 OUT len=2 data[2]=83 44 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=1 data[1]=7E 
 VirtualLogic8: command result=1 opcode=07E pending=0 config_bytes=0 sync=0 readback=0
@@ -39,21 +41,32 @@ VirtualLogic8: EP01 OUT len=65 data[64]=5F 7F 3E FF FF FF FF FF FF FF FF FF FF F
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=64 data[64]=7F 3E FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF AA 99 55 66 30 A1 00 07 20 00 31 A1 03 80 31 41 3D 08 31 61 09 EE 31 C2 04 00 10 93 30 E1 00 CF 30 C1 00 81 20 00 20 00 20 00 20 00 20 00 
 VirtualLogic8: command result=1 opcode=07F pending=0 config_bytes=62 sync=1 readback=0
-Closing PosixDeleteHandle, FCB=0xFFFF938FB10CE5E0
-VirtualLogic8: command result=1 opcode=07F pending=0 config_bytes=63488 sync=1 readback=0
 [0004:0d08]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
-[0004:10f4]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
-[0004:10f4]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
+[0004:2550]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
+[0004:2ab8]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
+[0004:2550]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
+VirtualLogic8: command result=1 opcode=07F pending=0 config_bytes=63488 sync=1 readback=0
+[0004:1298]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
+[0004:2ab8]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
 VirtualLogic8: command result=1 opcode=07F pending=0 config_bytes=126976 sync=1 readback=0
-[0004:10f4]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
-[0004:2ab8]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
-[0004:2ab8]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
 VirtualLogic8: command result=1 opcode=07F pending=0 config_bytes=190464 sync=1 readback=0
-[0004:10f4]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
-[0004:10f4]CcFlushCachePriv: PreProcess returned FALSE, nothing to do (SOP=FFFFA8877B4E5978, IoStatus=0x0)
 VirtualLogic8: command result=1 opcode=07F pending=0 config_bytes=253952 sync=1 readback=0
 VirtualLogic8: command result=1 opcode=07F pending=0 config_bytes=317440 sync=1 readback=0
-VirtualLogic8: EP01 OUT len=5 data[5]=11 DD 8C 6A 3B 
+VirtualLogic8: EP01 OUT len=5 data[5]=12 D2 AA 64 18 
 VirtualLogic8: decoded command follows (EP01 plain)
 VirtualLogic8: EP01 OUT len=4 data[4]=80 01 7F AA 
-VirtualLogic8: command result=0 opcode=080 pending=0 config_bytes=340884 sync=1 readback=0
+VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=0
+VirtualLogic8: EP01 OUT len=5 data[5]=C3 C1 63 C6 E9 
+VirtualLogic8: decoded command follows (EP01 plain)
+VirtualLogic8: EP01 OUT len=4 data[4]=80 01 7F AA 
+VirtualLogic8: command result=1 opcode=080 pending=0 config_bytes=340884 sync=1 readback=0
+VirtualLogic8: EP01 OUT len=4 data[4]=D1 3B C2 BA 
+VirtualLogic8: decoded command follows (EP01 plain)
+VirtualLogic8: EP01 OUT len=3 data[3]=81 01 7F 
+VirtualLogic8: command result=1 opcode=081 pending=1 config_bytes=340884 sync=1 readback=1
+VirtualLogic8: EP81 IN len=512 data[0]=
+VirtualLogic8: EP81 reply bytes=1 first=21
+VirtualLogic8: EP01 OUT len=5 data[5]=D5 4A 91 6E F5 
+VirtualLogic8: decoded command follows (EP01 plain)
+VirtualLogic8: EP01 OUT len=4 data[4]=80 01 00 80 
+VirtualLogic8: command result=0 opcode=080 pending=0 config_bytes=340884 sync=1 readback=1
