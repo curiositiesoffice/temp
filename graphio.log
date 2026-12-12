@@ -1,27 +1,27 @@
-[2026-12-12 16:19:41.891] [main] [info] [saleae_log.cpp:354] Logfile path set to: C:\Users\adam\AppData\Roaming\Logic\logs\2026-12-12_16-19-38_2d9cf047-e4d8-45e4-a065-cad0ecd24f7c\graphio.log
-[2026-12-12 16:19:41.891] [main] [critical] [saleae_log.cpp:357] Global logging level is set to: info
-[2026-12-12 16:19:43.366] [main] [info] [graph_server.cpp:832] Creating session -2
-[2026-12-12 16:19:43.434] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: -2
-[2026-12-12 16:19:43.434] [main] [info] [graph_server.cpp:915] DeleteGraph( -2 )
-[2026-12-12 16:19:43.778] [main] [info] [graph_server.cpp:832] Creating session -1
-[2026-12-12 16:19:44.098] [usb] [info] [DevicesManager.cpp:198] Resetting DevicesManager
-[2026-12-12 16:19:44.257] [usb] [info] [base_usb_manager.cpp:33] SALEAE_IGNORE_DEVICE is set to NullOpt
-[2026-12-12 16:19:44.340] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=801.547 MB, proc_mem_usage=328.285 MB
-[2026-12-12 16:19:44.486] [main] [info] [WindowsUsbDevice.cpp:1120] Found current device path in USB list, name: saleae logic 8 usb logic analyzer
-[2026-12-12 16:19:44.490] [usb] [info] [WindowsUsbDevice.cpp:160] Usb Host type in use: Unknown/Other. Full name: VirtualLogic8 diagnostic Logic 8 USB controller
-[2026-12-12 16:19:44.491] [usb] [info] [WindowsUsbDevice.cpp:258] USB Speed: USB_HIGH_SPEED
-[2026-12-12 16:19:44.491] [usb] [info] [usb_device_utils.cpp:214] IsFirmwareDownloaded
-[2026-12-12 16:19:44.491] [usb] [info] [usb_device_utils.cpp:219] 4 endpoints
-[2026-12-12 16:19:44.518] [device] [info] [LogicGraduateDevice.cpp:59] Logic 8 Device ID: 0x21384349474f4c56
-[2026-12-12 16:19:44.519] [device] [info] [LogicGraduateDevice.cpp:78] Hardware revision: 0.0.0
-[2026-12-12 16:19:44.520] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=0%) to DSInitializing(msg=, progress=39.011094683235356%)
-[2026-12-12 16:19:44.727] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=39.011094683235356%) to DSInitializing(msg=, progress=44.014796822379466%)
-[2026-12-12 16:19:44.978] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=44.014796822379466%) to DSInitializing(msg=, progress=49.01849896152357%)
-[2026-12-12 16:19:45.155] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=49.01849896152357%) to DSInitializing(msg=, progress=54.02220110066768%)
-[2026-12-12 16:19:45.325] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=54.02220110066768%) to DSInitializing(msg=, progress=59.02590323981178%)
-[2026-12-12 16:19:45.377] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=781.246 MB, proc_mem_usage=337.578 MB
-[2026-12-12 16:19:45.637] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=59.02590323981178%) to DSInitializing(msg=, progress=64.02960537895589%)
-[2026-12-12 16:19:45.787] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=64.02960537895589%) to DSInitializing(msg=, progress=69.0333075181%)
-[2026-12-12 16:19:45.858] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=69.0333075181%) to DSInitializing(msg=, progress=74.03700965724411%)
-[2026-12-12 16:19:45.930] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=74.03700965724411%) to DSInitializing(msg=, progress=79.04071179638821%)
-[2026-12-12 16:19:45.987] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=79.04071179
+[2026-12-12 16:31:07.643] [main] [info] [saleae_log.cpp:354] Logfile path set to: C:\Users\adam\AppData\Roaming\Logic\logs\2026-12-12_16-31-03_bdce4f50-8a74-4e89-8e3c-41e44e16d7dc\graphio.log
+[2026-12-12 16:31:07.643] [main] [critical] [saleae_log.cpp:357] Global logging level is set to: info
+[2026-12-12 16:31:09.072] [main] [info] [graph_server.cpp:832] Creating session -2
+[2026-12-12 16:31:09.146] [main] [info] [graph_server.cpp:890] DeleteGraphData SessionId: -2
+[2026-12-12 16:31:09.146] [main] [info] [graph_server.cpp:915] DeleteGraph( -2 )
+[2026-12-12 16:31:09.483] [main] [info] [graph_server.cpp:832] Creating session -1
+[2026-12-12 16:31:09.845] [usb] [info] [DevicesManager.cpp:198] Resetting DevicesManager
+[2026-12-12 16:31:09.967] [usb] [info] [base_usb_manager.cpp:33] SALEAE_IGNORE_DEVICE is set to NullOpt
+[2026-12-12 16:31:10.044] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=798.270 MB, proc_mem_usage=323.980 MB
+[2026-12-12 16:31:10.214] [main] [info] [WindowsUsbDevice.cpp:1120] Found current device path in USB list, name: saleae logic 8 usb logic analyzer
+[2026-12-12 16:31:10.219] [usb] [info] [WindowsUsbDevice.cpp:160] Usb Host type in use: Unknown/Other. Full name: VirtualLogic8 diagnostic Logic 8 USB controller
+[2026-12-12 16:31:10.220] [usb] [info] [WindowsUsbDevice.cpp:258] USB Speed: USB_HIGH_SPEED
+[2026-12-12 16:31:10.220] [usb] [info] [usb_device_utils.cpp:214] IsFirmwareDownloaded
+[2026-12-12 16:31:10.220] [usb] [info] [usb_device_utils.cpp:219] 4 endpoints
+[2026-12-12 16:31:10.313] [device] [info] [LogicGraduateDevice.cpp:59] Logic 8 Device ID: 0x21384349474f4c56
+[2026-12-12 16:31:10.338] [device] [info] [LogicGraduateDevice.cpp:78] Hardware revision: 0.0.0
+[2026-12-12 16:31:10.338] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=0%) to DSInitializing(msg=, progress=39.011094683235356%)
+[2026-12-12 16:31:10.485] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=39.011094683235356%) to DSInitializing(msg=, progress=44.014796822379466%)
+[2026-12-12 16:31:10.690] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=44.014796822379466%) to DSInitializing(msg=, progress=49.01849896152357%)
+[2026-12-12 16:31:10.830] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=49.01849896152357%) to DSInitializing(msg=, progress=54.02220110066768%)
+[2026-12-12 16:31:10.917] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=54.02220110066768%) to DSInitializing(msg=, progress=59.02590323981178%)
+[2026-12-12 16:31:11.081] [monitor] [critical] [graph_server.cpp:378] System Memory Usage: sys_total=4074.512 MB, sys_avail=758.441 MB, proc_mem_usage=353.656 MB
+[2026-12-12 16:31:11.265] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=59.02590323981178%) to DSInitializing(msg=, progress=64.02960537895589%)
+[2026-12-12 16:31:11.391] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=64.02960537895589%) to DSInitializing(msg=, progress=69.0333075181%)
+[2026-12-12 16:31:11.477] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=69.0333075181%) to DSInitializing(msg=, progress=74.03700965724411%)
+[2026-12-12 16:31:11.573] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=74.03700965724411%) to DSInitializing(msg=, progress=79.04071179638821%)
+[2026-12-12 16:31:11.700] [device] [info] [GenericDevice.cpp:67] Updating device state (Logic8/0x21384349474F4C56) from DSInitializing(msg=, progress=79.04071179
