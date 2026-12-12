@@ -1,0 +1,1 @@
+{"source":"physical SLogic USB","rate_hz":10000000,"channels":8,"samples":100000000,"raw_bytes":100000000,"host_start_unix_ms":1797105099920,"rate_override":true,"channels_override":true,"experimental_bandwidth":false,"post_capture_endpoint_quiet":true,"physical_stop_verified":false,"continuity_verified":false,"timebase_verified":false}
